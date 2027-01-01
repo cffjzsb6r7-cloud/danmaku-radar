@@ -1,6 +1,6 @@
 {
-  "week": "2026-12-25 ~ 2026-12-31",
-  "last_fetch": "2026-12-31 05:55:31",
+  "week": "2026-12-26 ~ 2027-01-01",
+  "last_fetch": "2027-01-01 06:21:38",
   "platform": "bilibili",
   "content_rank": [
     {
@@ -11,226 +11,137 @@
       "pic": "https://i2.hdslb.com/bfs/archive/e537aa210584c7464391ed4e6406ea96d2ebabf4.jpg",
       "category": "影视剪辑",
       "topics": [
+        "俄罗斯",
         "重音テト",
         "初音ミク",
-        "俄罗斯",
         "乌克兰",
         "AI创作者"
       ],
       "published_at": "2026-12-28",
-      "comment_summary": "公开评论约 12860 条，热评：当我打开主页想大吃一顿时（男人的叹气声）；怎么这么多人维护这个歌手，她被欺负完全是罪有应得吧？当年她艹粉的事件大家都忘了吗？我就是受害者！[酸",
-      "summary": "《Молчание》是一条影视剪辑类、内容向视频，核心话题是「影视剪辑」。观众弹幕高频出现「其实就是个毛子，只是替换成初音了」「本视频由东斯拉夫大模型生成」，说明大家在讨论这些点。评论区讨论集中在「当我打开主页想大吃一顿时（男人的叹气声）；怎么这么多人维护这个歌手，她被欺负完全是罪有」。",
+      "comment_summary": "公开评论约 15618 条，热评：当我打开主页想大吃一顿时（男人的叹气声）；饥荒多久了b站这个byd终于发救济粮了[doge]",
+      "summary": "《Молчание》是一条影视剪辑类、内容向视频，核心话题是「影视剪辑」。观众弹幕高频出现「其实就是个毛子，只是替换成初音了」「你到底跟ai说了什么！！！」，说明大家在讨论这些点。评论区讨论集中在「当我打开主页想大吃一顿时（男人的叹气声）；饥荒多久了b站这个byd终于发救济粮了[do」。",
       "desc": "",
       "duration": 145,
       "author_mid": 3747560271383702,
-      "author_fans": 33103,
+      "author_fans": 48088,
       "author_archives": 1,
       "author_level": 3,
       "author_sign": "越饿越没劲做饭，越没劲做饭越饿",
       "top_comments": [
         {
           "user": "气泡水和甜饼",
-          "likes": 814,
+          "likes": 1182,
           "content": "当我打开主页想大吃一顿时（男人的叹气声）"
         },
         {
-          "user": "不才不说不",
-          "likes": 748,
-          "content": "怎么这么多人维护这个歌手，她被欺负完全是罪有应得吧？当年她艹粉的事件大家都忘了吗？我就是受害者！[酸了]"
+          "user": "Satou鼠",
+          "likes": 114,
+          "content": "饥荒多久了b站这个byd终于发救济粮了[doge]"
         },
         {
-          "user": "咖啡与酒都是水",
-          "likes": 112,
-          "content": "这视频评论区，神人扎堆了。明明是战争类破碎感绝望感的视频。对着个逼虚拟人哈气"
+          "user": "见习爱抖露",
+          "likes": 206,
+          "content": "尽管这是一个优秀的作品，我十分肯定作者的表现，但是癫狂与荒诞的表现仍有不够，距离斯拉夫文学的高度还差了一些\n然而，我是说然而，然而弹幕里那一些骑士团的表现，更是让这个视频的后现代的朋克主义完成了升华，现在这是完美的斯拉夫作品了[少女乐团派对_开心]"
         }
       ],
       "danmaku_words": [
         {
+          "word": "什么",
+          "count": 23
+        },
+        {
           "word": "初音",
-          "count": 16
+          "count": 17
         },
         {
           "word": "这里",
           "count": 16
         },
         {
-          "word": "什么",
-          "count": 14
-        },
-        {
-          "word": "弹幕",
-          "count": 14
-        },
-        {
-          "word": "一个",
-          "count": 14
-        },
-        {
-          "word": "视频",
-          "count": 13
-        },
-        {
           "word": "不要",
+          "count": 14
+        },
+        {
+          "word": "高空",
           "count": 12
         },
         {
-          "word": "维打",
-          "count": 11
+          "word": "空抛",
+          "count": 12
         },
         {
-          "word": "战争",
-          "count": 11
+          "word": "抛物",
+          "count": 12
         },
         {
-          "word": "打击",
-          "count": 11
+          "word": "高空抛",
+          "count": 12
+        },
+        {
+          "word": "空抛物",
+          "count": 12
+        },
+        {
+          "word": "高空抛物",
+          "count": 12
         }
       ],
       "stats": {
-        "likes": 523759,
-        "like_growth": 336416,
-        "comments": 12860,
-        "saves": 234613,
-        "views": 3149502
+        "likes": 714710,
+        "like_growth": 318485,
+        "comments": 15618,
+        "saves": 322091,
+        "views": 4155898
       }
     },
     {
       "rank": 2,
-      "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
-      "author": "原神",
-      "url": "https://www.bilibili.com/video/BV1QE1ZzLEP7",
-      "pic": "https://i1.hdslb.com/bfs/archive/018517a2e71de4efcfa6a798e4ce56b23ecb2d22.jpg",
-      "category": "手机游戏",
-      "topics": [
-        "安娜丝塔夏",
-        "米哈游",
-        "miHoYo",
-        "冰之女皇",
-        "原神"
-      ],
-      "published_at": "2026-12-29",
-      "comment_summary": "公开评论约 13927 条，热评：大家好！这里是人类手搓动画工作室FLiiiP（Fǔ～Lì～Pǔ）！很荣幸受到原神邀请，和原神团队一起；冷知识 这张才是官方自己放的视频封面",
-      "summary": "《《原神》安娜丝塔夏 动画MV -「雪落」》是一条手机游戏类、内容向视频，核心话题是「原神、安娜丝塔、动画」。简介里它写道：本次特别EP《雪落 And the Snow Falls》，由HOYO-MiX音乐团队制作，由歌手polnalyubvi演唱。。观众弹幕高频出现「祝你幸福，安娜丝塔夏」「祝你幸福，安娜斯塔夏」，说明大家在讨论这些点。评论区讨论集中在「大家好！这里是人类手搓动画工作室FLiiiP；冷知识 这张才是官方自己放的视频封面」。",
-      "desc": "本次特别EP《雪落 And the Snow Falls》，由HOYO-MiX音乐团队制作，由歌手polnalyubvi演唱。\n——————————————————\n \n音乐出品：HOYO-MiX\n作曲：李洋（HOYO-MiX）\n演唱：polnalyubvi\n动画制作：FLiiiP Design\n\nГде боль, где любовь? \n何处是苦痛，何处是爱？\n \nУвы, для бедной тени лишь печальный вздох. \n唯有一声叹息在我心里，为那个可怜的、凄苦的灵魂",
-      "duration": 203,
-      "author_mid": 401742377,
-      "author_fans": 21046496,
-      "author_archives": 774,
-      "author_level": 6,
-      "author_sign": "原神官方账号",
-      "top_comments": [
-        {
-          "user": "FLiiiPDesign",
-          "likes": 20604,
-          "content": "大家好！这里是人类手搓动画工作室FLiiiP（Fǔ～Lì～Pǔ）！很荣幸受到原神邀请，和原神团队一起创作了这支特别EP动画，这次也有进行一些新尝试，希望大家喜欢：）预祝大家新年快乐！[原神_哇][原神_哇][原神_哇]"
-        },
-        {
-          "user": "夏日的蘑菇坂",
-          "likes": 3611,
-          "content": "冷知识 这张才是官方自己放的视频封面"
-        },
-        {
-          "user": "灵若PPQ",
-          "likes": 3370,
-          "content": "晚点还有真人 ep 噢，叶大帝的演员"
-        }
-      ],
-      "danmaku_words": [
-        {
-          "word": "安娜",
-          "count": 126
-        },
-        {
-          "word": "塔夏",
-          "count": 126
-        },
-        {
-          "word": "娜丝",
-          "count": 121
-        },
-        {
-          "word": "丝塔",
-          "count": 121
-        },
-        {
-          "word": "安娜丝",
-          "count": 121
-        },
-        {
-          "word": "娜丝塔",
-          "count": 121
-        },
-        {
-          "word": "丝塔夏",
-          "count": 121
-        },
-        {
-          "word": "安娜丝塔",
-          "count": 121
-        },
-        {
-          "word": "娜丝塔夏",
-          "count": 121
-        },
-        {
-          "word": "带来",
-          "count": 120
-        }
-      ],
-      "stats": {
-        "likes": 288275,
-        "like_growth": 288275,
-        "comments": 13927,
-        "saves": 84577,
-        "views": 2605347
-      }
-    },
-    {
-      "rank": 3,
-      "title": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
+      "title": "舌尖上的中庭【绯铃角魔篇】【AI MV】",
       "author": "Xavier_白昼",
       "url": "https://www.bilibili.com/video/BV1Xt2PzYEwc",
       "pic": "https://i1.hdslb.com/bfs/archive/676507a405edfba632e0d5ee691c52e4158bd6f9.jpg",
       "category": "小剧场",
       "topics": [
+        "音乐",
         "伪纪录片",
-        "舌尖上的中庭"
+        "舌尖上的中庭",
+        "AI音乐"
       ],
       "published_at": "2026-12-29",
-      "comment_summary": "公开评论约 7617 条，热评：老大，我看了你几个视频，很好看，美中不足的是山洞里面信号不太好，有点卡卡的；一只都能把我榨晕过去 这么多只 会 会死",
-      "summary": "《舌尖上的中庭【绯铃角魔篇】【AI全民制作人】》是一条小剧场类、内容向视频，核心话题是「舌尖上的、中庭、绯铃角魔」。简介里它写道：舌尖上的中庭【绯铃角魔篇】[本作品由 LibTV 制作][本作品由@LibTV 制作]。观众弹幕高频出现「不是怎么老被炸啊」「一天被炸几次赚大发了」，说明大家在讨论这些点。评论区讨论集中在「老大，我看了你几个视频，很好看，美中不足的是；一只都能把我榨晕过去 这么多只 会 会死」。",
+      "comment_summary": "公开评论约 7756 条，热评：老大，我看了你几个视频，很好看，美中不足的是山洞里面信号不太好，有点卡卡的；只要不是舌尖上的后庭就好",
+      "summary": "《舌尖上的中庭【绯铃角魔篇】【AI MV】》是一条小剧场类、内容向视频，核心话题是「舌尖上的、中庭、绯铃角魔」。简介里它写道：舌尖上的中庭【绯铃角魔篇】[本作品由 LibTV 制作][本作品由@LibTV 制作]。观众弹幕高频出现「一天被炸几次赚大发了」「不是怎么老被炸啊」，说明大家在讨论这些点。评论区讨论集中在「老大，我看了你几个视频，很好看，美中不足的是；只要不是舌尖上的后庭就好」。",
       "desc": "舌尖上的中庭【绯铃角魔篇】[本作品由 LibTV 制作][本作品由@LibTV 制作]\n听说每年春末，生活在高山牧场上的绯铃角魔，都会与漫山遍野的鲜花一同进入花期。她们所产的绯铃花蜜，仅仅一滴，便能让人的五感变得异常敏锐……\n咦？那位姑娘刚刚还在追蝴蝶，怎么一转眼就趴在花丛里吃起花来了？我们赶紧过去瞧瞧吧～",
       "duration": 255,
       "author_mid": 26494818,
-      "author_fans": 303892,
+      "author_fans": 357248,
       "author_archives": 29,
       "author_level": 6,
       "author_sign": "商务合作+BaiZhoumanju523（不是本人不闲聊不出号）",
       "top_comments": [
         {
           "user": "祁风鱼_",
-          "likes": 481,
+          "likes": 610,
           "content": "老大，我看了你几个视频，很好看，美中不足的是山洞里面信号不太好，有点卡卡的"
         },
         {
-          "user": "an643285379",
-          "likes": 74,
-          "content": "一只都能把我榨晕过去 这么多只 会 会死"
+          "user": "冻原上的春天",
+          "likes": 137,
+          "content": "只要不是舌尖上的后庭就好"
         },
         {
-          "user": "冻原上的春天",
-          "likes": 43,
-          "content": "只要不是舌尖上的后庭就好"
+          "user": "凌晨2G起床翻身",
+          "likes": 245,
+          "content": "我感觉这种题材很适合做成SLG的小游戏啊，主角身为一个资深xx员，要趁一个阶段去找动物娘收集她们身上的的东西卖钱也好收集也好，然后这种东西会在某种特定的情况下才会产出"
         }
       ],
       "danmaku_words": [
         {
-          "word": "暴力",
-          "count": 22
+          "word": "被炸",
+          "count": 23
         },
         {
-          "word": "被炸",
-          "count": 21
+          "word": "暴力",
+          "count": 23
         },
         {
           "word": "要炸",
@@ -266,118 +177,118 @@
         }
       ],
       "stats": {
-        "likes": 250473,
-        "like_growth": 250473,
-        "comments": 7617,
-        "saves": 108888,
-        "views": 2150450
+        "likes": 338599,
+        "like_growth": 198333,
+        "comments": 7756,
+        "saves": 150463,
+        "views": 2875434
       }
     },
     {
-      "rank": 4,
-      "title": "复联5这么拍！影院炸了我都夸它响！",
-      "author": "特效小哥studio",
-      "url": "https://www.bilibili.com/video/BV1qo2LzGE4X",
-      "pic": "https://i1.hdslb.com/bfs/archive/ec9087e314b52121443dfc3b7501b2597a2ad704.jpg",
-      "category": "日常",
+      "rank": 3,
+      "title": "在你首页上躺一会",
+      "author": "逗比的雀巢",
+      "url": "https://www.bilibili.com/video/BV1Yw22znEgh",
+      "pic": "https://i2.hdslb.com/bfs/archive/c271ab310bf9109bce68c0ab23410d0c2e25fb3f.jpg",
+      "category": "搞笑",
       "topics": [
-        "超级英雄",
-        "钢铁侠",
+        "娱乐",
         "搞笑",
-        "漫威",
-        "蜘蛛侠",
-        "updream",
-        "燃",
-        "毁灭博士"
+        "帅哥",
+        "搞笑视频",
+        "恶搞",
+        "生活",
+        "vlog",
+        "搞笑小剧场"
       ],
-      "published_at": "2026-12-27",
-      "comment_summary": "公开评论约 14177 条，热评：🐴德，前几天去电影院看了个盗版，真的蠢死我了。\n还得是正版，看的得劲啊。；以前：ai垃圾不如实拍\n现在：实拍垃圾还不如ai",
-      "summary": "《复联5这么拍！影院炸了我都夸它响！》是一条日常类、内容向视频，核心话题是「复联、这么拍、影院炸了」。简介里它写道：啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊。观众弹幕高频出现「哦对的对的对的」「杜姆博士:那还说啥，这把给你了」，说明大家在讨论这些点。评论区讨论集中在「德，前几天去电影院看了个盗版，真的蠢死我了。；以前：ai垃圾不如实拍 现在：实拍垃圾还不如」。",
-      "desc": "啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
-      "duration": 262,
-      "author_mid": 3066511,
-      "author_fans": 4773656,
-      "author_archives": 531,
+      "published_at": "2026-12-30",
+      "comment_summary": "公开评论约 11416 条，热评：我之前还一直以为这个女生是ai的娘化雀巢，居然是真人演员呀（无恶意）雀巢工作室终于招到女员工了吗（有；马上就要跳旦了",
+      "summary": "《在你首页上躺一会》是一条搞笑类、内容向视频，核心话题是「在你首页、上躺一会」。简介里它写道：累死了，这样的话 今年也是14期。。观众弹幕高频出现「跑起来，雀巢」「等等，不是ai是真人啊？」，说明大家在讨论这些点。评论区讨论集中在「我之前还一直以为这个女生是ai的娘化雀巢，居；马上就要跳旦了」。",
+      "desc": "累死了，这样的话 今年也是14期。",
+      "duration": 321,
+      "author_mid": 5294454,
+      "author_fans": 11631572,
+      "author_archives": 181,
       "author_level": 6,
-      "author_sign": "突破次元，增援未来！ 合作wx:VFXboys updream特约导演",
+      "author_sign": "没有ins 商务合作 加微信 NSHOUSE888 某博@逗比的雀大巢  \n编导 剪辑 摄影 有意者联系v zyn_123456231",
       "top_comments": [
         {
-          "user": "曼妮纱",
-          "likes": 3313,
-          "content": "🐴德，前几天去电影院看了个盗版，真的蠢死我了。\n还得是正版，看的得劲啊。"
+          "user": "白泽_1795",
+          "likes": 1397,
+          "content": "我之前还一直以为这个女生是ai的娘化雀巢，居然是真人演员呀（无恶意）雀巢工作室终于招到女员工了吗（有恶意）"
         },
         {
-          "user": "Mairegen",
-          "likes": 1478,
-          "content": "以前：ai垃圾不如实拍\n现在：实拍垃圾还不如ai"
+          "user": "努力摸鱼の柒风",
+          "likes": 675,
+          "content": "马上就要跳旦了"
         },
         {
-          "user": "李长寿QwQ",
-          "likes": 1307,
-          "content": "真这样拍多好[笑哭]所有角色都表现了各自领域的强项，杜姆的战斗力也体现出来了，输了但是对面全明星也不亏"
+          "user": "努力摸鱼の柒风",
+          "likes": 419,
+          "content": "雀巢先生，关于你今年只更了14期，请问你有什么看法吗？"
         }
       ],
       "danmaku_words": [
         {
-          "word": "洛基",
-          "count": 29
+          "word": "雀巢",
+          "count": 28
         },
         {
-          "word": "对的",
-          "count": 25
+          "word": "不是",
+          "count": 21
         },
         {
-          "word": "杜姆",
-          "count": 24
+          "word": "视频",
+          "count": 21
         },
         {
-          "word": "这才",
+          "word": "啊啊",
           "count": 19
         },
         {
-          "word": "锤子",
-          "count": 18
+          "word": "甲方",
+          "count": 16
         },
         {
-          "word": "哨兵",
-          "count": 17
-        },
-        {
-          "word": "电影",
+          "word": "整段",
           "count": 15
         },
         {
-          "word": "的对",
-          "count": 14
+          "word": "啊啊啊",
+          "count": 15
         },
         {
-          "word": "对的对",
-          "count": 14
+          "word": "火影",
+          "count": 13
         },
         {
-          "word": "的对的",
-          "count": 14
+          "word": "怎么",
+          "count": 13
+        },
+        {
+          "word": "这个",
+          "count": 13
         }
       ],
       "stats": {
-        "likes": 398049,
-        "like_growth": 103460,
-        "comments": 14177,
-        "saves": 128795,
-        "views": 5977986
+        "likes": 347831,
+        "like_growth": 347831,
+        "comments": 11416,
+        "saves": 75119,
+        "views": 3951510
       }
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "羊村第六季（1）",
       "author": "小潮院长",
       "url": "https://www.bilibili.com/video/BV1Fr2rzJEni",
       "pic": "https://i0.hdslb.com/bfs/archive/daba9c65e5e31c81048d9698cab0a9acb6b948d8.jpg",
       "category": "搞笑",
       "topics": [
-        "下饭",
-        "综艺",
         "搞笑",
+        "综艺",
+        "下饭",
         "UP主综艺",
         "UP主IP",
         "羊村",
@@ -385,361 +296,174 @@
         "小潮team"
       ],
       "published_at": "2026-12-30",
-      "comment_summary": "公开评论约 10472 条，热评：这一集没有放饭环节和决策币嘛，我可最喜欢看的就是大家一场游戏之后坐在一起吃饭的时候了，还有一天游戏后；老李长得好像大头[doge]",
-      "summary": "《羊村第六季（1）》是一条搞笑类、内容向视频，核心话题是「羊村第六」。简介里它写道：羊村6来啦！！大活真的真的太不容易了，。观众弹幕高频出现「高斯：嗯」「高斯当npc当怕了」，说明大家在讨论这些点。评论区讨论集中在「这一集没有放饭环节和决策币嘛，我可最喜欢看的；老李长得好像大头[doge]」。",
+      "comment_summary": "公开评论约 13406 条，热评：这一集没有放饭环节和决策币嘛，我可最喜欢看的就是大家一场游戏之后坐在一起吃饭的时候了，还有一天游戏后；老李长得好像大头[doge]",
+      "summary": "《羊村第六季（1）》是一条搞笑类、内容向视频，核心话题是「羊村第六」。简介里它写道：羊村6来啦！！大活真的真的太不容易了，。观众弹幕高频出现「高斯：嗯」「神偷杜海皇」，说明大家在讨论这些点。评论区讨论集中在「这一集没有放饭环节和决策币嘛，我可最喜欢看的；老李长得好像大头[doge]」。",
       "desc": "羊村6来啦！！大活真的真的太不容易了，\n会加快更新，希望观众朋友喜欢本系列！\n游戏均为节目效果，请勿当真！\n感谢《蛋仔派对》对本节目的倾情赞助！\n感谢大家！祝大家天天开心！！",
       "duration": 3138,
       "author_mid": 5970160,
-      "author_fans": 15791860,
+      "author_fans": 15797159,
       "author_archives": 414,
       "author_level": 6,
       "author_sign": "微博发生活@小潮院长哈哈哈 希望给你带来快乐 ｜ 商务合作请联系QQ2284771898",
       "top_comments": [
         {
           "user": "Ash-阿灰",
-          "likes": 142,
+          "likes": 283,
           "content": "这一集没有放饭环节和决策币嘛，我可最喜欢看的就是大家一场游戏之后坐在一起吃饭的时候了，还有一天游戏后晚上睡前串房环节，每个人睡前都在做什么[难过]"
         },
         {
           "user": "HoodCat街头猫",
-          "likes": 109,
+          "likes": 184,
           "content": "老李长得好像大头[doge]"
         },
         {
           "user": "马浩宁最大黑粉",
-          "likes": 239,
+          "likes": 333,
           "content": "挑战一个赞当一天头像，明天开始（反正都会沉下去）话说马哥知不知道自己还有个系列叫来我家玩"
         }
       ],
       "danmaku_words": [
         {
           "word": "哈哈",
-          "count": 73
+          "count": 80
         },
         {
           "word": "哈哈哈",
-          "count": 51
+          "count": 55
         },
         {
           "word": "高斯",
-          "count": 30
+          "count": 34
         },
         {
           "word": "哈哈哈哈",
-          "count": 30
+          "count": 33
         },
         {
           "word": "海皇",
-          "count": 23
-        },
-        {
-          "word": "小潮",
-          "count": 18
-        },
-        {
-          "word": "第一",
-          "count": 16
+          "count": 21
         },
         {
           "word": "一个",
-          "count": 15
-        },
-        {
-          "word": "这个",
-          "count": 14
+          "count": 19
         },
         {
           "word": "胖迪",
+          "count": 18
+        },
+        {
+          "word": "小潮",
+          "count": 16
+        },
+        {
+          "word": "马哥",
+          "count": 14
+        },
+        {
+          "word": "小杨",
           "count": 13
         }
       ],
       "stats": {
-        "likes": 206322,
-        "like_growth": 206322,
-        "comments": 10470,
-        "saves": 81708,
-        "views": 1771433
+        "likes": 321355,
+        "like_growth": 321355,
+        "comments": 13406,
+        "saves": 135179,
+        "views": 3560438
+      }
+    },
+    {
+      "rank": 5,
+      "title": "《原神》特别EP -「雪落」MV",
+      "author": "原神",
+      "url": "https://www.bilibili.com/video/BV1jH2KzLEki",
+      "pic": "https://i0.hdslb.com/bfs/archive/cc28f7dfdded58c025af9b291f5e139fe026c208.jpg",
+      "category": "MV",
+      "topics": [
+        "雪落",
+        "米哈游",
+        "miHoYo",
+        "原神"
+      ],
+      "published_at": "2026-12-30",
+      "comment_summary": "公开评论约 10295 条，热评：欢迎旅行者前往QQ音乐和酷狗音乐搜索「原神」，参与《原神》「雪落」音乐主题活动，领取40原石等游戏内；这眼神绝了，不同的气质在一个人身上体现出来",
+      "summary": "《《原神》特别EP -「雪落」MV》是一条MV类、内容向视频，核心话题是「原神、特别、雪落」。简介里它写道：本次特别EP《雪落 And the Snow Falls》，由HOYO-MiX音乐团队制作，由演员Marina Alexandrova表演，由歌手polnaly。观众弹幕高频出现「至冬和安娜丝塔夏也有属于自己的《轻涟》」「mhy你把谁请来了！」，说明大家在讨论这些点。评论区讨论集中在「欢迎旅行者前往QQ音乐和酷狗音乐搜索「原神」；这眼神绝了，不同的气质在一个人身上体现出来」。",
+      "desc": "本次特别EP《雪落 And the Snow Falls》，由HOYO-MiX音乐团队制作，由演员Marina Alexandrova表演，由歌手polnalyubvi演唱。\n——————————————————\n \n音乐出品：HOYO-MiX\n作曲：李洋（HOYO-MiX）\n演唱：polnalyubvi\n\n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+      "duration": 192,
+      "author_mid": 401742377,
+      "author_fans": 21048972,
+      "author_archives": 777,
+      "author_level": 6,
+      "author_sign": "原神官方账号",
+      "top_comments": [
+        {
+          "user": "原神",
+          "likes": 17934,
+          "content": "欢迎旅行者前往QQ音乐和酷狗音乐搜索「原神」，参与《原神》「雪落」音乐主题活动，领取40原石等游戏内奖励。"
+        },
+        {
+          "user": "翔离",
+          "likes": 5623,
+          "content": "这眼神绝了，不同的气质在一个人身上体现出来"
+        },
+        {
+          "user": "无能的二哈",
+          "likes": 5778,
+          "content": "玛丽娜·亚历山德罗娃\n俄剧 《叶卡捷琳娜大帝》:叶卡捷琳娜二世扮演者"
+        }
+      ],
+      "danmaku_words": [
+        {
+          "word": "乌拉",
+          "count": 196
+        },
+        {
+          "word": "来了",
+          "count": 75
+        },
+        {
+          "word": "安娜",
+          "count": 70
+        },
+        {
+          "word": "塔夏",
+          "count": 70
+        },
+        {
+          "word": "皇安",
+          "count": 66
+        },
+        {
+          "word": "带来",
+          "count": 66
+        },
+        {
+          "word": "来无",
+          "count": 66
+        },
+        {
+          "word": "无垢",
+          "count": 66
+        },
+        {
+          "word": "垢的",
+          "count": 66
+        },
+        {
+          "word": "的黎",
+          "count": 66
+        }
+      ],
+      "stats": {
+        "likes": 270284,
+        "like_growth": 270284,
+        "comments": 10295,
+        "saves": 64778,
+        "views": 2484661
       }
     },
     {
       "rank": 6,
-      "title": "《医闹失败》",
-      "author": "伤心欲茄222",
-      "url": "https://www.bilibili.com/video/BV1Fs2WzTEqC",
-      "pic": "https://i1.hdslb.com/bfs/archive/5d3aa092346a039f77bc5fc0f88ff9956101cff0.jpg",
-      "category": "日常",
-      "topics": [
-        "搞笑",
-        "八嘎",
-        "配音小剧场"
-      ],
-      "published_at": "2026-12-28",
-      "comment_summary": "公开评论约 4591 条，热评：医生，你的锦旗中怎么有条金腰带啊，八个鸭肉；白天：谁都能欺负一下\n晚上：谁都能欺负一下",
-      "summary": "《《医闹失败》》是一条日常类、内容向视频，核心话题是「医闹失败」。观众弹幕高频出现「与其寻找患者，不如自己创造一个患者」「666还有格斗场上赚医生KPI的」，说明大家在讨论这些点。评论区讨论集中在「医生，你的锦旗中怎么有条金腰带啊，八个鸭肉；白天：谁都能欺负一下 晚上：谁都能欺负一下」。",
-      "desc": "-",
-      "duration": 148,
-      "author_mid": 3493260618106936,
-      "author_fans": 4550636,
-      "author_archives": 541,
-      "author_level": 6,
-      "author_sign": "你染上八嘎区up主了？你疯啦！合作：nasu222（备注来意） \n *素材源自网络 侵联删",
-      "top_comments": [
-        {
-          "user": "只只是菜鸟2",
-          "likes": 1427,
-          "content": "医生，你的锦旗中怎么有条金腰带啊，八个鸭肉"
-        },
-        {
-          "user": "杰匕young",
-          "likes": 666,
-          "content": "白天：谁都能欺负一下\n晚上：谁都能欺负一下"
-        },
-        {
-          "user": "S_Francis",
-          "likes": 556,
-          "content": "弃医从文学——鲁迅\n弃医从军工——加特林\n[喜极而泣][笑哭][大笑]"
-        }
-      ],
-      "danmaku_words": [
-        {
-          "word": "哈哈",
-          "count": 139
-        },
-        {
-          "word": "哈哈哈",
-          "count": 106
-        },
-        {
-          "word": "哈哈哈哈",
-          "count": 75
-        },
-        {
-          "word": "自己",
-          "count": 38
-        },
-        {
-          "word": "医生",
-          "count": 27
-        },
-        {
-          "word": "没有",
-          "count": 24
-        },
-        {
-          "word": "医闹",
-          "count": 20
-        },
-        {
-          "word": "患者",
-          "count": 18
-        },
-        {
-          "word": "一个",
-          "count": 14
-        },
-        {
-          "word": "业绩",
-          "count": 14
-        }
-      ],
-      "stats": {
-        "likes": 317323,
-        "like_growth": 132951,
-        "comments": 4591,
-        "saves": 23577,
-        "views": 3796314
-      }
-    },
-    {
-      "rank": 7,
-      "title": "灭霸，你无法回去，也没人会再叫你扎啤",
-      "author": "ReeUsage",
-      "url": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
-      "pic": "https://i1.hdslb.com/bfs/archive/12fdf8a6499d6d12504aa0609cabb49eab56a5bd.jpg",
-      "category": "日常",
-      "topics": [
-        "复仇者联盟",
-        "超级英雄",
-        "校园",
-        "扎啤",
-        "AI动画",
-        "AI影视",
-        "MJ宇宙",
-        "灭霸"
-      ],
-      "published_at": "2026-12-27",
-      "comment_summary": "公开评论约 7176 条，热评：这视频缺点是太长了，优点也是太长了，把中学生该有的细节真的几乎全写进去了，但是看着又太平常了，但平平；“也许我们再没机会滑雪了”\n“我们一定得滑，否则就没意思了”\n“我们要去滑，没错”\n“我们一定得滑”",
-      "summary": "《灭霸，你无法回去，也没人会再叫你扎啤》是一条日常类、内容向视频，核心话题是「灭霸、你无法回、也没人会」。简介里它写道：BGM：。观众弹幕高频出现「奇异博士又成顶尖外科医生了」「奇异大专变博士了」，说明大家在讨论这些点。评论区讨论集中在「这视频缺点是太长了，优点也是太长了，把中学生；“也许我们再没机会滑雪了” “我们一定得滑，」。",
-      "desc": "BGM：\n贝多芬：第三交响曲“英雄”·第三乐章\n贝多芬：第五交响曲“命运”\n柴可夫斯基：花之圆舞曲\n罗西尼：贼鹊序曲\n施特劳斯：查拉图斯特拉如是说\n巴赫：G弦上的咏叹调\nサカナクション：新宝島\nサカナクション：目が明く藍色\n\n使用Happywan生成\n根据真实事件改编",
-      "duration": 1954,
-      "author_mid": 1984117460,
-      "author_fans": 8472,
-      "author_archives": 2,
-      "author_level": 6,
-      "author_sign": "",
-      "top_comments": [
-        {
-          "user": "小号大号星",
-          "likes": 265,
-          "content": "这视频缺点是太长了，优点也是太长了，把中学生该有的细节真的几乎全写进去了，但是看着又太平常了，但平平淡淡才是真"
-        },
-        {
-          "user": "稚泪",
-          "likes": 1021,
-          "content": "“也许我们再没机会滑雪了”\n“我们一定得滑，否则就没意思了”\n“我们要去滑，没错”\n“我们一定得滑”\n“希望我们能就此说定了”\n“说定了可一点也靠不住”"
-        },
-        {
-          "user": "Liu_森",
-          "likes": 35,
-          "content": "能别做这么好吗"
-        }
-      ],
-      "danmaku_words": [
-        {
-          "word": "手机",
-          "count": 34
-        },
-        {
-          "word": "古一",
-          "count": 19
-        },
-        {
-          "word": "灭霸",
-          "count": 18
-        },
-        {
-          "word": "奇异",
-          "count": 16
-        },
-        {
-          "word": "青春",
-          "count": 16
-        },
-        {
-          "word": "不是",
-          "count": 16
-        },
-        {
-          "word": "哈哈",
-          "count": 15
-        },
-        {
-          "word": "这下",
-          "count": 13
-        },
-        {
-          "word": "细节",
-          "count": 13
-        },
-        {
-          "word": "这个",
-          "count": 13
-        }
-      ],
-      "stats": {
-        "likes": 162014,
-        "like_growth": 81264,
-        "comments": 7176,
-        "saves": 95913,
-        "views": 1624686
-      }
-    },
-    {
-      "rank": 8,
-      "title": "在你首页上躺一会",
-      "author": "逗比的雀巢",
-      "url": "https://www.bilibili.com/video/BV1Yw22znEgh",
-      "pic": "https://i2.hdslb.com/bfs/archive/c271ab310bf9109bce68c0ab23410d0c2e25fb3f.jpg",
-      "category": "搞笑",
-      "topics": [
-        "搞笑",
-        "搞笑视频",
-        "帅哥",
-        "生活",
-        "恶搞",
-        "娱乐",
-        "vlog",
-        "搞笑小剧场"
-      ],
-      "published_at": "2026-12-30",
-      "comment_summary": "公开评论约 8087 条，热评：我之前还一直以为这个女生是ai的娘化雀巢，居然是真人演员呀（无恶意）雀巢工作室终于招到女员工了吗（有；马上就要跳旦了",
-      "summary": "《在你首页上躺一会》是一条搞笑类、内容向视频，核心话题是「在你首页、上躺一会」。简介里它写道：累死了，这样的话 今年也是14期。。观众弹幕高频出现「跑起来，雀巢」「这么容易就相信我了（）」，说明大家在讨论这些点。评论区讨论集中在「我之前还一直以为这个女生是ai的娘化雀巢，居；马上就要跳旦了」。",
-      "desc": "累死了，这样的话 今年也是14期。",
-      "duration": 321,
-      "author_mid": 5294454,
-      "author_fans": 11624186,
-      "author_archives": 181,
-      "author_level": 6,
-      "author_sign": "没有ins 商务合作 加微信 NSHOUSE888 某博@逗比的雀大巢  \n编导 剪辑 摄影 有意者联系v zyn_123456231",
-      "top_comments": [
-        {
-          "user": "白泽_1795",
-          "likes": 804,
-          "content": "我之前还一直以为这个女生是ai的娘化雀巢，居然是真人演员呀（无恶意）雀巢工作室终于招到女员工了吗（有恶意）"
-        },
-        {
-          "user": "努力摸鱼の柒风",
-          "likes": 444,
-          "content": "马上就要跳旦了"
-        },
-        {
-          "user": "努力摸鱼の柒风",
-          "likes": 252,
-          "content": "雀巢先生，关于你今年只更了14期，请问你有什么看法吗？"
-        }
-      ],
-      "danmaku_words": [
-        {
-          "word": "雀巢",
-          "count": 27
-        },
-        {
-          "word": "不是",
-          "count": 19
-        },
-        {
-          "word": "哈哈",
-          "count": 19
-        },
-        {
-          "word": "甲方",
-          "count": 15
-        },
-        {
-          "word": "视频",
-          "count": 15
-        },
-        {
-          "word": "我了",
-          "count": 13
-        },
-        {
-          "word": "哈哈哈",
-          "count": 13
-        },
-        {
-          "word": "火影",
-          "count": 12
-        },
-        {
-          "word": "相信",
-          "count": 11
-        },
-        {
-          "word": "真的",
-          "count": 11
-        }
-      ],
-      "stats": {
-        "likes": 193991,
-        "like_growth": 193991,
-        "comments": 8087,
-        "saves": 39207,
-        "views": 1837547
-      }
-    },
-    {
-      "rank": 9,
       "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚",
       "author": "六神磊磊",
       "url": "https://www.bilibili.com/video/BV1gE1ZzLE8B",
@@ -753,30 +477,30 @@
         "AI MV 大赛"
       ],
       "published_at": "2026-12-28",
-      "comment_summary": "公开评论约 5518 条，热评：谁说这文科生老了？\n这文科生一点都不老！；「说是PK 其实并没有互踩 宋词在唐诗的山上建楼台」这条评论说得真好",
-      "summary": "《不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚》是一条人文历史类、内容向视频，核心话题是「不会有更、强的阵容、唐诗宋词」。观众弹幕高频出现「易安姐到现在估计也会玩摇滚哈哈哈」「春晚：你们这么搞，我……」，说明大家在讨论这些点。评论区讨论集中在「谁说这文科生老了？ 这文科生一点都不老！；「说是PK 其实并没有互踩 宋词在唐诗的山上」。",
+      "comment_summary": "公开评论约 7480 条，热评：谁说这文科生老了？\n这文科生一点都不老！；「说是PK 其实并没有互踩 宋词在唐诗的山上建楼台」这条评论说得真好",
+      "summary": "《不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚》是一条人文历史类、内容向视频，核心话题是「不会有更、强的阵容、唐诗宋词」。观众弹幕高频出现「易安姐到现在估计也会玩摇滚哈哈哈」「李煜当然算宋朝，因为他货真价实的投降归宋了呀」，说明大家在讨论这些点。评论区讨论集中在「谁说这文科生老了？ 这文科生一点都不老！；「说是PK 其实并没有互踩 宋词在唐诗的山上」。",
       "desc": "",
       "duration": 703,
       "author_mid": 702149749,
-      "author_fans": 81566,
+      "author_fans": 87598,
       "author_archives": 79,
       "author_level": 6,
       "author_sign": "众所周知，我的主业是读金庸。\n商务：17723666483",
       "top_comments": [
         {
           "user": "QianDream206",
-          "likes": 291,
+          "likes": 530,
           "content": "谁说这文科生老了？\n这文科生一点都不老！"
         },
         {
           "user": "雷霆米饭大人",
-          "likes": 194,
+          "likes": 358,
           "content": "「说是PK 其实并没有互踩 宋词在唐诗的山上建楼台」这条评论说得真好"
         },
         {
-          "user": "甜蜜的溏心",
-          "likes": 54,
-          "content": "太精彩了，这才是节目吧！看的热血沸腾，热泪盈眶[大哭]我爱所有的诗词人，长大了，发现所有的都能在诗词找到共鸣，给我力量继续向前！还有，他们一个个出场真的太帅了，每个人，还有没有出现的熟悉的诗词人，也都是我热爱的，谢谢你们"
+          "user": "跟小鬼们爆了",
+          "likes": 171,
+          "content": "坏了，不小心刷到了，应该留着春晚看的"
         }
       ],
       "danmaku_words": [
@@ -785,878 +509,142 @@
           "count": 25
         },
         {
-          "word": "啊啊",
-          "count": 21
+          "word": "哈哈",
+          "count": 20
+        },
+        {
+          "word": "这个",
+          "count": 17
         },
         {
           "word": "李煜",
-          "count": 20
-        },
-        {
-          "word": "哈哈",
-          "count": 19
-        },
-        {
-          "word": "婉约",
-          "count": 19
+          "count": 16
         },
         {
           "word": "清照",
-          "count": 18
-        },
-        {
-          "word": "啊啊啊",
-          "count": 18
+          "count": 16
         },
         {
           "word": "李清",
-          "count": 17
+          "count": 15
         },
         {
           "word": "李清照",
-          "count": 17
-        },
-        {
-          "word": "啊啊啊啊",
-          "count": 15
-        }
-      ],
-      "stats": {
-        "likes": 132418,
-        "like_growth": 132418,
-        "comments": 5518,
-        "saves": 65653,
-        "views": 2208037
-      }
-    },
-    {
-      "rank": 10,
-      "title": "利维坦：一场跨越十四年的深海重逢",
-      "author": "-小大象-",
-      "url": "https://www.bilibili.com/video/BV1vr25zeEBR",
-      "pic": "https://i0.hdslb.com/bfs/archive/67baba028d30b5b1191706d47ac5a102aee6d736.jpg",
-      "category": "日常",
-      "topics": [
-        "利维坦",
-        "海怪"
-      ],
-      "published_at": "2026-12-27",
-      "comment_summary": "公开评论约 3010 条，热评：恭喜你离开了互联网深水区；好故事不需要死亡与悲剧来令它自身深刻，100昏🤓",
-      "summary": "《利维坦：一场跨越十四年的深海重逢》是一条日常类、内容向视频，核心话题是「利维坦、一场跨越、十四年的」。观众弹幕高频出现「去吧利维坦！我等着你回来！」「既然体型和水域有关为什么要给她换池子?」，说明大家在讨论这些点。评论区讨论集中在「恭喜你离开了互联网深水区；好故事不需要死亡与悲剧来令它自身深刻，100」。",
-      "desc": "",
-      "duration": 854,
-      "author_mid": 391031993,
-      "author_fans": 81721,
-      "author_archives": 244,
-      "author_level": 6,
-      "author_sign": "",
-      "top_comments": [
-        {
-          "user": "超星领袖",
-          "likes": 132,
-          "content": "恭喜你离开了互联网深水区"
-        },
-        {
-          "user": "逆境锋芒",
-          "likes": 414,
-          "content": "好故事不需要死亡与悲剧来令它自身深刻，100昏🤓"
-        },
-        {
-          "user": "忍三赶紧死",
-          "likes": 718,
-          "content": "能让一只围绕着整个深海转一圈的巨大生物跟你产生共鸣，听我的，学学声纳吧[笑哭]"
-        }
-      ],
-      "danmaku_words": [
-        {
-          "word": "什么",
-          "count": 26
-        },
-        {
-          "word": "利维",
-          "count": 22
-        },
-        {
-          "word": "维坦",
-          "count": 22
-        },
-        {
-          "word": "利维坦",
-          "count": 22
-        },
-        {
-          "word": "不是",
-          "count": 20
-        },
-        {
-          "word": "灯塔",
-          "count": 17
-        },
-        {
-          "word": "生物",
-          "count": 16
-        },
-        {
-          "word": "就是",
-          "count": 12
-        },
-        {
-          "word": "渔夫",
-          "count": 12
-        },
-        {
-          "word": "没有",
-          "count": 12
-        }
-      ],
-      "stats": {
-        "likes": 197403,
-        "like_growth": 197403,
-        "comments": 3010,
-        "saves": 51426,
-        "views": 3702644
-      }
-    },
-    {
-      "rank": 11,
-      "title": "2026,你会如何描述这一年？",
-      "author": "百万剪辑狮",
-      "url": "https://www.bilibili.com/video/BV1cv1ZzeER8",
-      "pic": "https://i1.hdslb.com/bfs/archive/6e047905f1d051332830ae18f1a954b0ed081d6b.jpg",
-      "category": "竞技体育",
-      "topics": [
-        "混剪",
-        "漫威",
-        "电影",
-        "2026影视年终盘点",
-        "巡礼",
-        "2026",
-        "回顾",
-        "年度"
-      ],
-      "published_at": "2026-12-29",
-      "comment_summary": "公开评论约 5098 条，热评：明年的混剪可能是ai一键生成[微笑]；ai时代依旧需要人类来剪出这样的视频给大家看[doge_金箍]",
-      "summary": "《2026,你会如何描述这一年？》是一条竞技体育类、内容向视频，核心话题是「你会如何、描述这一」。观众弹幕高频出现「世界未有之大变局」「许飞最有种的女人」，说明大家在讨论这些点。评论区讨论集中在「明年的混剪可能是ai一键生成[微笑]；ai时代依旧需要人类来剪出这样的视频给大家看」。",
-      "desc": "",
-      "duration": 405,
-      "author_mid": 335692980,
-      "author_fans": 2181938,
-      "author_archives": 149,
-      "author_level": 6,
-      "author_sign": "多看,多剪,多想!   (商务wx:Bwjjs1，剪辑课程在主页）",
-      "top_comments": [
-        {
-          "user": "灰昏君",
-          "likes": 225,
-          "content": "明年的混剪可能是ai一键生成[微笑]"
-        },
-        {
-          "user": "一颗小花生O_o",
-          "likes": 74,
-          "content": "ai时代依旧需要人类来剪出这样的视频给大家看[doge_金箍]"
-        },
-        {
-          "user": "楠戏尘世",
-          "likes": 33,
-          "content": "今年互联网比以往好很多，很多负面东西像mj校园，做题王最后都通向了好的一面。\nai的发展让一些想法丰富的创作者展现了他的天赋\n很多好梗像 大拇指👍🏻时代，派大星土耳其等"
-        }
-      ],
-      "danmaku_words": [
-        {
-          "word": "许飞",
-          "count": 47
-        },
-        {
-          "word": "世界",
-          "count": 36
-        },
-        {
-          "word": "界和",
-          "count": 21
-        },
-        {
-          "word": "和平",
-          "count": 21
-        },
-        {
-          "word": "世界和",
-          "count": 21
-        },
-        {
-          "word": "界和平",
-          "count": 21
-        },
-        {
-          "word": "世界和平",
-          "count": 21
-        },
-        {
-          "word": "一年",
-          "count": 20
-        },
-        {
-          "word": "飞许",
-          "count": 19
-        },
-        {
-          "word": "许飞许",
-          "count": 19
-        }
-      ],
-      "stats": {
-        "likes": 124078,
-        "like_growth": 124078,
-        "comments": 5097,
-        "saves": 53519,
-        "views": 957099
-      }
-    },
-    {
-      "rank": 12,
-      "title": "我把千问大小姐做到了MC里",
-      "author": "老丹Daniel",
-      "url": "https://www.bilibili.com/video/BV1GV1ZzUEDn",
-      "pic": "https://i1.hdslb.com/bfs/archive/e7f3e6c7832bc0d6f582e208b4c5438fc63d7ef4.jpg",
-      "category": "单机游戏",
-      "topics": [
-        "我的世界",
-        "我的世界模组",
-        "Minecraft",
-        "千问",
-        "千问大小姐",
-        "Ai",
-        "千问大小姐驾到"
-      ],
-      "published_at": "2026-12-28",
-      "comment_summary": "公开评论约 2805 条，热评：窝建议把所有AI接进游戏看赛博斗蛐蛐喵[Cat2_EatByDonut]；我  可  爱  吗",
-      "summary": "《我把千问大小姐做到了MC里》是一条单机游戏类、内容向视频，核心话题是「我把千问、大小姐做、到了」。简介里它写道：模组制作：@老丹Daniel。观众弹幕高频出现「「领域展开·旷透之眼」」「千问：我先编写一个连锁挖掘的mod」，说明大家在讨论这些点。评论区讨论集中在「窝建议把所有AI接进游戏看赛博斗蛐蛐喵[Ca；我 可 爱 吗」。",
-      "desc": "模组制作：@老丹Daniel",
-      "duration": 453,
-      "author_mid": 26947053,
-      "author_fans": 1081518,
-      "author_archives": 79,
-      "author_level": 6,
-      "author_sign": "超级大鸽子 商务合作联系VX：Danielliea",
-      "top_comments": [
-        {
-          "user": "一位没名的人",
-          "likes": 199,
-          "content": "窝建议把所有AI接进游戏看赛博斗蛐蛐喵[Cat2_EatByDonut]"
-        },
-        {
-          "user": "潘西得-李",
-          "likes": 1046,
-          "content": "我  可  爱  吗"
-        },
-        {
-          "user": "EEEELUMA",
-          "likes": 158,
-          "content": "首先mod不可能做到这么灵活的程度这肯定是动画，其次我不玩了，根本没有这样的mod"
-        }
-      ],
-      "danmaku_words": [
-        {
-          "word": "千问",
-          "count": 62
-        },
-        {
-          "word": "什么",
-          "count": 19
-        },
-        {
-          "word": "大小",
           "count": 15
         },
         {
-          "word": "小姐",
+          "word": "我们",
           "count": 15
-        },
-        {
-          "word": "大小姐",
-          "count": 15
-        },
-        {
-          "word": "领域",
-          "count": 11
-        },
-        {
-          "word": "展开",
-          "count": 11
-        },
-        {
-          "word": "不是",
-          "count": 11
-        },
-        {
-          "word": "来了",
-          "count": 11
-        },
-        {
-          "word": "挖矿",
-          "count": 10
-        }
-      ],
-      "stats": {
-        "likes": 173619,
-        "like_growth": 173619,
-        "comments": 2805,
-        "saves": 44389,
-        "views": 3098189
-      }
-    },
-    {
-      "rank": 13,
-      "title": "【苏星河】一个国产软件里，究竟塞了多少功能？",
-      "author": "苏星河牛通",
-      "url": "https://www.bilibili.com/video/BV1b42FzmEsU",
-      "pic": "https://i1.hdslb.com/bfs/archive/21cbfa33ef6078e9ca5c677dceec563794a02509.jpg",
-      "category": "数码",
-      "topics": [
-        "科技猎手",
-        "百度",
-        "数码",
-        "科技",
-        "手机",
-        "苏星河牛通",
-        "淘宝",
-        "支付宝"
-      ],
-      "published_at": "2026-12-28",
-      "comment_summary": "公开评论约 11260 条，热评：就是都在捞钱，就没一个好好做软件的。骨子里面的穷病。都2026年了还一个个恐惧怕没钱了会变回穷鬼，都；我 50%的电都是这样被浪费的",
-      "summary": "《【苏星河】一个国产软件里，究竟塞了多少功能？》是一条数码类、内容向视频，核心话题是「苏星河、一个国产、软件里」。简介里它写道：结尾有惊喜！。观众弹幕高频出现「再见了，苏小弟」「再见了苏小弟」，说明大家在讨论这些点。评论区讨论集中在「就是都在捞钱，就没一个好好做软件的。骨子里面；我 50%的电都是这样被浪费的」。",
-      "desc": "结尾有惊喜！",
-      "duration": 734,
-      "author_mid": 598464467,
-      "author_fans": 3171119,
-      "author_archives": 124,
-      "author_level": 6,
-      "author_sign": "一个测评软件的号，但遍布惊喜。（商务合作VX：vivianxiao12）",
-      "top_comments": [
-        {
-          "user": "七角屋V2779",
-          "likes": 1436,
-          "content": "就是都在捞钱，就没一个好好做软件的。骨子里面的穷病。都2026年了还一个个恐惧怕没钱了会变回穷鬼，都忘了自己已经是骆驼了，也都忘了活着的意义。"
-        },
-        {
-          "user": "大伟囚",
-          "likes": 503,
-          "content": "我 50%的电都是这样被浪费的"
-        },
-        {
-          "user": "陌生人祝你幸福",
-          "likes": 669,
-          "content": "看到弹幕放p：免费的就是这样。\n那请问了，开了会员的电视、电影、番剧、音乐、游戏等服务一定很好了？"
-        }
-      ],
-      "danmaku_words": [
-        {
-          "word": "哈哈",
-          "count": 82
         },
         {
           "word": "哈哈哈",
-          "count": 68
+          "count": 14
         },
         {
-          "word": "哈哈哈哈",
-          "count": 54
-        },
-        {
-          "word": "软件",
-          "count": 26
-        },
-        {
-          "word": "再见",
-          "count": 25
-        },
-        {
-          "word": "小弟",
-          "count": 25
-        },
-        {
-          "word": "见了",
-          "count": 24
-        },
-        {
-          "word": "再见了",
-          "count": 24
-        },
-        {
-          "word": "苏小",
-          "count": 24
-        },
-        {
-          "word": "苏小弟",
-          "count": 24
+          "word": "啊啊",
+          "count": 14
         }
       ],
       "stats": {
-        "likes": 108781,
-        "like_growth": 108781,
-        "comments": 11260,
-        "saves": 31566,
-        "views": 1345353
+        "likes": 195530,
+        "like_growth": 195530,
+        "comments": 7480,
+        "saves": 101639,
+        "views": 3238185
       }
     },
     {
-      "rank": 14,
-      "title": "童年国漫大乱斗【年度动画巡礼】",
-      "author": "AI小王子Jay",
-      "url": "https://www.bilibili.com/video/BV1Es1fzcEb7",
-      "pic": "https://i2.hdslb.com/bfs/archive/c58ec3b1c30eb06f4c72247eee8ad6b27f3bac07.jpg",
-      "category": "综合",
+      "rank": 7,
+      "title": "【完整版】2027年天安门广场第一场升国旗仪式",
+      "author": "央视新闻",
+      "url": "https://www.bilibili.com/video/BV1Kt28zbEuA",
+      "pic": "https://i1.hdslb.com/bfs/archive/66910394c40d9f5aea84ff65f257b989943cd17c.jpg",
+      "category": "日常",
       "topics": [
-        "AI",
-        "动画",
-        "童年回忆",
-        "国产动画",
-        "#童年回忆",
-        "#跨次元对决",
-        "热血",
-        "国漫"
+        "新年",
+        "天安门广场",
+        "升旗",
+        "2027"
       ],
-      "published_at": "2026-12-28",
-      "comment_summary": "公开评论约 5201 条，热评：先生：这需要很多版权[doge_金箍]；最后一幕那鼻子和牙齿，幻视摩尔庄园了[笑哭]然后突然想到，咋没摩尔呢",
-      "summary": "《童年国漫大乱斗【年度动画巡礼】》是一条综合类、盘点向视频，核心话题是「童年国漫、大乱斗、年度动画」。简介里它写道：大家都熟悉几个呢？看过的都应该是00后了吧。观众弹幕高频出现「懂你意思」「懂你意思！！！」，说明大家在讨论这些点。评论区讨论集中在「先生：这需要很多版权[doge_金箍]；最后一幕那鼻子和牙齿，幻视摩尔庄园了[笑哭]」。",
-      "desc": "大家都熟悉几个呢？看过的都应该是00后了吧",
-      "duration": 284,
-      "author_mid": 1018895938,
-      "author_fans": 118173,
-      "author_archives": 165,
+      "published_at": "2026-12-31",
+      "comment_summary": "公开评论约 9629 条，热评：新的一年祝大家\n椎骨、胸骨、颅骨、骶骨，骨骨生威；\n背肌、胸肌、颈肌、躯干肌，块块有力；\n消化、呼吸；晚上要少熬夜\n\n躺在床上不要总是刷手机\n\n胃不好就少吃辣少喝冷饮\n\n受了委屈就要哭出来\n\n纵然现实使",
+      "summary": "《【完整版】2027年天安门广场第一场升国旗仪式》是一条日常类、内容向视频，核心话题是「完整版、年天安门、广场第一」。观众弹幕高频出现「新年快乐！」「新年快乐」，说明大家在讨论这些点。评论区讨论集中在「新的一年祝大家 椎骨、胸骨、颅骨、骶骨，骨骨；晚上要少熬夜 躺在床上不要总是刷手机 胃不好」。",
+      "desc": "",
+      "duration": 231,
+      "author_mid": 456664753,
+      "author_fans": 25250324,
+      "author_archives": 11694,
       "author_level": 6,
-      "author_sign": "课程咨询/商务合作（切记备注来意）：zhangjun_studio 满血AI模型调用：01agi.ai",
+      "author_sign": "中央广播电视总台央视新闻官方账号",
       "top_comments": [
         {
-          "user": "深爱的女孩r",
-          "likes": 67,
-          "content": "先生：这需要很多版权[doge_金箍]"
+          "user": "要千鑫不是千辛",
+          "likes": 140,
+          "content": "新的一年祝大家\n椎骨、胸骨、颅骨、骶骨，骨骨生威；\n背肌、胸肌、颈肌、躯干肌，块块有力；\n消化、呼吸、循环、泌尿、生殖、运动、神经、内分泌，八大系统团结友爱；\n静脉、动脉，六脉调和；\n体循环、肺循环、血液循环、体液循环，环环通畅；\n右心房、右心室、左心房、左心室，心心向荣；\n中枢神经系统、周围神经系统、躯体神经、内脏神经，协调运作、神清气爽。 \n祝福从延髓出发，沿着迷走神经穿过颈静脉孔，出颅绕左锁"
         },
         {
-          "user": "白云EIGHT",
-          "likes": 161,
-          "content": "最后一幕那鼻子和牙齿，幻视摩尔庄园了[笑哭]然后突然想到，咋没摩尔呢"
-        },
-        {
-          "user": "北城海未眠-",
-          "likes": 75,
-          "content": "好怀念，基本全认识，我再加几个我认识的铠甲勇士，神兽金刚，快乐酷宝，巴啦啦小魔仙，屎壳郎开大车，兔子帮，蓝猫，玩陀螺的那个，小车吃钢镚变身的"
-        }
-      ],
-      "danmaku_words": [
-        {
-          "word": "意思",
-          "count": 100
-        },
-        {
-          "word": "懂你",
-          "count": 98
-        },
-        {
-          "word": "你意",
-          "count": 98
-        },
-        {
-          "word": "懂你意",
-          "count": 98
-        },
-        {
-          "word": "你意思",
-          "count": 98
-        },
-        {
-          "word": "懂你意思",
-          "count": 98
-        },
-        {
-          "word": "来了",
-          "count": 16
-        },
-        {
-          "word": "历险",
-          "count": 15
-        },
-        {
-          "word": "险记",
-          "count": 15
-        },
-        {
-          "word": "历险记",
-          "count": 15
-        }
-      ],
-      "stats": {
-        "likes": 123410,
-        "like_growth": 123410,
-        "comments": 5200,
-        "saves": 38863,
-        "views": 933635
-      }
-    },
-    {
-      "rank": 15,
-      "title": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
-      "author": "卡曼来福",
-      "url": "https://www.bilibili.com/video/BV1JU2wz3Exb",
-      "pic": "https://i0.hdslb.com/bfs/archive/3458cb9a3b5cc240d23c24fae0aeb07e1edff089.jpg",
-      "category": "原创音乐",
-      "topics": [
-        "原创动画",
-        "原创",
-        "updream",
-        "来可灵开番了"
-      ],
-      "published_at": "2026-12-29",
-      "comment_summary": "公开评论约 2432 条，热评：@夕祆 主角光环是人工的，干这活的人叫周五双——他不能请假。\n结尾旁白说「这一路走来，无人暗中相助，；我操，太牛逼了",
-      "summary": "《她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】》是一条原创音乐类、体验向视频，核心话题是「她每一次、突破极限、都是我在」。简介里它写道：《主角光环制造局》你以为的主角光环，其实是我的全职工作。观众弹幕高频出现「6，时间停止我还打什么」「你到底看穿了什么啊？！」，说明大家在讨论这些点。评论区讨论集中在「@夕祆 主角光环是人工的，干这活的人叫周五双；我操，太牛逼了」。",
-      "desc": "《主角光环制造局》你以为的主角光环，其实是我的全职工作",
-      "duration": 517,
-      "author_mid": 630982929,
-      "author_fans": 15545,
-      "author_archives": 23,
-      "author_level": 5,
-      "author_sign": "拼命更新ing",
-      "top_comments": [
-        {
-          "user": "祆宝的鱼",
-          "likes": 5,
-          "content": "@夕祆 主角光环是人工的，干这活的人叫周五双——他不能请假。\n结尾旁白说「这一路走来，无人暗中相助，全凭一己之力」，观众刚看完是谁在替他接断剑。\n热评说 AI 让绝世天才的封印松动了；我看是先给每个天才配了个周五双。"
-        },
-        {
-          "user": "古月木北夹子",
-          "likes": 25,
-          "content": "我操，太牛逼了"
-        },
-        {
-          "user": "空白-向未来进发",
+          "user": "MC光敏中心",
           "likes": 88,
-          "content": "兄弟一定得搞那个推广啊[星星眼]虽然剧情真不咋地但动画的构思真的很有趣"
+          "content": "晚上要少熬夜\n\n躺在床上不要总是刷手机\n\n胃不好就少吃辣少喝冷饮\n\n受了委屈就要哭出来\n\n纵然现实使我们遍体鳞伤\n\n我们也要学会微笑前行\n\n要学会珍惜身边的人\n\n自己要学会照顾好自己\n\n晚上好，陌生人\n\n同时也祝你2026～2027永远快乐。\n\n每一天都有好心情(=・ω・=)\n\n大家都要好好的（转自B站好友）"
+        },
+        {
+          "user": "不惑也惑矣",
+          "likes": 44,
+          "content": "祝祖国新年快乐，祝愿祖国国泰民安、繁荣富强！"
         }
       ],
       "danmaku_words": [
         {
-          "word": "哈哈",
-          "count": 76
+          "word": "新年",
+          "count": 389
         },
         {
-          "word": "哈哈哈",
-          "count": 56
+          "word": "快乐",
+          "count": 389
         },
         {
-          "word": "哈哈哈哈",
-          "count": 39
+          "word": "年快",
+          "count": 388
         },
         {
-          "word": "什么",
-          "count": 25
+          "word": "新年快",
+          "count": 388
         },
         {
-          "word": "不是",
-          "count": 15
+          "word": "年快乐",
+          "count": 388
         },
         {
-          "word": "到底",
-          "count": 12
+          "word": "新年快乐",
+          "count": 388
         },
         {
-          "word": "不会",
-          "count": 10
+          "word": "敬礼",
+          "count": 6
         },
         {
-          "word": "中二",
-          "count": 10
+          "word": "元旦",
+          "count": 1
         },
         {
-          "word": "回忆",
-          "count": 10
+          "word": "旦快",
+          "count": 1
         },
         {
-          "word": "这个",
-          "count": 10
+          "word": "元旦快",
+          "count": 1
         }
       ],
       "stats": {
-        "likes": 132466,
-        "like_growth": 132466,
-        "comments": 2432,
-        "saves": 51455,
-        "views": 1657071
+        "likes": 288927,
+        "like_growth": 288927,
+        "comments": 9627,
+        "saves": 19344,
+        "views": 992654
       }
     },
     {
-      "rank": 16,
-      "title": "地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长",
-      "author": "瞎通不设计了",
-      "url": "https://www.bilibili.com/video/BV1AQ2MzYESY",
-      "pic": "https://i0.hdslb.com/bfs/archive/22eb66b05119c221641aae2d74796817305e8912.jpg",
-      "category": "家居房产",
-      "topics": [
-        "生活记录",
-        "了不起的平凡人",
-        "爱回收严选",
-        "留守儿童",
-        "希望小学",
-        "校长"
-      ],
-      "published_at": "2026-12-29",
-      "comment_summary": "公开评论约 3487 条，热评：哪些学校只会筛选，这个学校才懂育人；越来越像私塾先生了。古人也不过如此，教教孩子，只是大众化，孩子能帮自己照顾下鸡鸭鱼蔬菜，还能帮别人，",
-      "summary": "《地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长》是一条家居房产类、内容向视频，核心话题是「地图上显、示倒闭的、希望小学」。观众弹幕高频出现「有种上个世纪的学校的感觉了，这很好啊」「这不是学校 这是私塾」，说明大家在讨论这些点。评论区讨论集中在「哪些学校只会筛选，这个学校才懂育人；越来越像私塾先生了。古人也不过如此，教教孩子」。",
-      "desc": "",
-      "duration": 366,
-      "author_mid": 1628708592,
-      "author_fans": 381407,
-      "author_archives": 257,
-      "author_level": 6,
-      "author_sign": "一个偶尔不正经的正经的设计师\n2026，干点儿正经事\n\n合：xiatong022",
-      "top_comments": [
-        {
-          "user": "93952087861_bili",
-          "likes": 281,
-          "content": "哪些学校只会筛选，这个学校才懂育人"
-        },
-        {
-          "user": "在路边的石头",
-          "likes": 594,
-          "content": "越来越像私塾先生了。古人也不过如此，教教孩子，只是大众化，孩子能帮自己照顾下鸡鸭鱼蔬菜，还能帮别人，培养动手能力的同时，还能减轻负担。如果心性平和，如此过完一生应该能接受"
-        },
-        {
-          "user": "鬼畜爱好者的兄弟",
-          "likes": 280,
-          "content": "他才配上感动中国，化缘帮助有困难的孩子，而不是培养精英，攒名声"
-        }
-      ],
-      "danmaku_words": [
-        {
-          "word": "学校",
-          "count": 33
-        },
-        {
-          "word": "回收",
-          "count": 29
-        },
-        {
-          "word": "教育",
-          "count": 28
-        },
-        {
-          "word": "爱回",
-          "count": 28
-        },
-        {
-          "word": "爱回收",
-          "count": 28
-        },
-        {
-          "word": "转转",
-          "count": 25
-        },
-        {
-          "word": "孩子",
-          "count": 24
-        },
-        {
-          "word": "生活",
-          "count": 21
-        },
-        {
-          "word": "老吴",
-          "count": 21
-        },
-        {
-          "word": "才是",
-          "count": 20
-        }
-      ],
-      "stats": {
-        "likes": 149382,
-        "like_growth": 149382,
-        "comments": 3486,
-        "saves": 13335,
-        "views": 1917400
-      }
-    },
-    {
-      "rank": 17,
-      "title": "普通人防呆指南",
-      "author": "波比-新派观察",
-      "url": "https://www.bilibili.com/video/BV13RSjz5EmB",
-      "pic": "https://i1.hdslb.com/bfs/archive/4e3ef8e3485f87dc048d7960fb5af97c7154d50d.jpg",
-      "category": "日常",
-      "topics": [
-        "防呆",
-        "生活常识",
-        "普通人"
-      ],
-      "published_at": "2026-12-26",
-      "comment_summary": "公开评论约 6497 条，热评：我擦，这不就是我吗，这都是我的秘传籍啊，我周围的朋友同事都不理解还，你居然都总结出来了，另外一说，你；于是，屏幕外的比波收藏了这个视频，然后这个视频就再也没用过了，比波的生活也一点变化没有…",
-      "summary": "《普通人防呆指南》是一条日常类、内容向视频，核心话题是「普通人防、呆指南」。观众弹幕高频出现「那这个杂物框会非常疯狂」「为了穿鞋放在旁边柜子上。然后忘了带」，说明大家在讨论这些点。评论区讨论集中在「我擦，这不就是我吗，这都是我的秘传籍啊，我周；于是，屏幕外的比波收藏了这个视频，然后这个视」。",
-      "desc": "-",
-      "duration": 155,
-      "author_mid": 1941339644,
-      "author_fans": 204002,
-      "author_archives": 177,
-      "author_level": 6,
-      "author_sign": "种一棵树最好的时间是现在 简单问题私信会回复 复杂咨询 /商务：bobobi03",
-      "top_comments": [
-        {
-          "user": "热心网友小周",
-          "likes": 1088,
-          "content": "我擦，这不就是我吗，这都是我的秘传籍啊，我周围的朋友同事都不理解还，你居然都总结出来了，另外一说，你这还不全哦[滑稽]"
-        },
-        {
-          "user": "november_32th",
-          "likes": 380,
-          "content": "于是，屏幕外的比波收藏了这个视频，然后这个视频就再也没用过了，比波的生活也一点变化没有…"
-        },
-        {
-          "user": "MRGNS",
-          "likes": 724,
-          "content": "定闹钟要写备注，不然到时候都不知道他在闹什么"
-        }
-      ],
-      "danmaku_words": [
-        {
-          "word": "杂物",
-          "count": 35
-        },
-        {
-          "word": "哈哈",
-          "count": 33
-        },
-        {
-          "word": "这个",
-          "count": 28
-        },
-        {
-          "word": "然后",
-          "count": 25
-        },
-        {
-          "word": "哈哈哈",
-          "count": 22
-        },
-        {
-          "word": "穿鞋",
-          "count": 20
-        },
-        {
-          "word": "就是",
-          "count": 18
-        },
-        {
-          "word": "物筐",
-          "count": 17
-        },
-        {
-          "word": "杂物筐",
-          "count": 17
-        },
-        {
-          "word": "物框",
-          "count": 16
-        }
-      ],
-      "stats": {
-        "likes": 419528,
-        "like_growth": 111554,
-        "comments": 6497,
-        "saves": 254199,
-        "views": 3264828
-      }
-    },
-    {
-      "rank": 18,
-      "title": "贝利亚奥特曼：第一集",
-      "author": "ZK旅丘",
-      "url": "https://www.bilibili.com/video/BV1ct25z5Eo2",
-      "pic": "https://i2.hdslb.com/bfs/archive/cecdc7b5b99ad9a759cb4d7a45f10f6a1cee5d73.jpg",
-      "category": "特摄",
-      "topics": [
-        "剧情",
-        "特摄",
-        "奥特曼",
-        "AI短片",
-        "AI特摄",
-        "贝利亚奥特曼"
-      ],
-      "published_at": "2026-12-27",
-      "comment_summary": "公开评论约 7784 条，热评：这不比奥美伽好看多了！可惜我们喜欢的贝贝是个嫉妒奥父的出生[呆]；快进到被屌面星人打成惊天两条区",
-      "summary": "《贝利亚奥特曼：第一集》是一条特摄类、内容向视频，核心话题是「贝利亚奥、特曼、第一集」。简介里它写道：仅作为同人传播，禁止搬运。观众弹幕高频出现「奥父:对的对的，这就是我想看到的口牙」「得保留点东西才知道你看得是贝利亚」，说明大家在讨论这些点。评论区讨论集中在「这不比奥美伽好看多了！可惜我们喜欢的贝贝是个；快进到被屌面星人打成惊天两条区」。",
-      "desc": "仅作为同人传播，禁止搬运",
-      "duration": 655,
-      "author_mid": 478021160,
-      "author_fans": 40670,
-      "author_archives": 21,
-      "author_level": 6,
-      "author_sign": "努力迈向梦想的咸鱼一条",
-      "top_comments": [
-        {
-          "user": "敌假_",
-          "likes": 493,
-          "content": "这不比奥美伽好看多了！可惜我们喜欢的贝贝是个嫉妒奥父的出生[呆]"
-        },
-        {
-          "user": "LZX1357",
-          "likes": 277,
-          "content": "快进到被屌面星人打成惊天两条区"
-        },
-        {
-          "user": "洛叶Shine",
-          "likes": 18,
-          "content": "当我点进主页想大看特看时（男人叹气声）"
-        }
-      ],
-      "danmaku_words": [
-        {
-          "word": "贝利",
-          "count": 53
-        },
-        {
-          "word": "利亚",
-          "count": 53
-        },
-        {
-          "word": "贝利亚",
-          "count": 53
-        },
-        {
-          "word": "奥特",
-          "count": 51
-        },
-        {
-          "word": "对的",
-          "count": 34
-        },
-        {
-          "word": "奥父",
-          "count": 27
-        },
-        {
-          "word": "就是",
-          "count": 26
-        },
-        {
-          "word": "这个",
-          "count": 25
-        },
-        {
-          "word": "特曼",
-          "count": 20
-        },
-        {
-          "word": "奥特曼",
-          "count": 20
-        }
-      ],
-      "stats": {
-        "likes": 196209,
-        "like_growth": 60434,
-        "comments": 7784,
-        "saves": 98501,
-        "views": 3200635
-      }
-    },
-    {
-      "rank": 19,
+      "rank": 8,
       "title": "《绝区零》世界观PV | 旧都重建计划",
       "author": "绝区零",
       "url": "https://www.bilibili.com/video/BV14u2kzFEwL",
@@ -1671,47 +659,47 @@
         "绝区零"
       ],
       "published_at": "2026-12-30",
-      "comment_summary": "公开评论约 6586 条，热评：[墩墩猪_喜欢]；本pv所有出现角色均不会歪。",
-      "summary": "《《绝区零》世界观PV | 旧都重建计划》是一条MAD·AMV类、内容向视频，核心话题是「绝区零、世界观、旧都重建」。简介里它写道：《旧都重建计划_第8194版》。观众弹幕高频出现「这三个女ai除了仙灵忘记了，还是对妖怪太熟悉了」「幽魂这里哼的是覆灭重生」，说明大家在讨论这些点。评论区讨论集中在「[墩墩猪_喜欢]；本pv所有出现角色均不会歪。」。",
+      "comment_summary": "公开评论约 8414 条，热评：本pv所有出现角色均不会歪。；有人和我一样觉得零号空洞发生变化了吗，我印象中这个空洞背景是偏蓝色的吧[思考][思考]",
+      "summary": "《《绝区零》世界观PV | 旧都重建计划》是一条MAD·AMV类、内容向视频，核心话题是「绝区零、世界观、旧都重建」。简介里它写道：《旧都重建计划_第8194版》。观众弹幕高频出现「这三个女ai除了仙灵忘记了，还是对妖怪太熟悉了」「自曝项圈，老米果然还是忘不了他的EVA！！」，说明大家在讨论这些点。评论区讨论集中在「本pv所有出现角色均不会歪。；有人和我一样觉得零号空洞发生变化了吗，我印象」。",
       "desc": "《旧都重建计划_第8194版》\n撰稿人：Ghost\n再改是狗。\n…因包含Youkai在内的不可抗力导致的意外状况除外。\n\n-领衔主演-\nGhost\n ‌\n-友情参演-\n艾什莉·德拉格纳\n梅洛·拉蒙蒂娅\n洛维塔·佩罗\n海德·加德纳\n莱欧希娅·艾芙海姆\n蕾欧娜·诺克图雅\n莉莉丝·安提赫普\n\n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.5版本「在我们的时代里」将于1月13日上线！\n3.5版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到共计可领取加密母带×20，参与活动还可瓜分66亿菲林！",
       "duration": 1316,
       "author_mid": 1636034895,
-      "author_fans": 8214334,
+      "author_fans": 8216862,
       "author_archives": 271,
       "author_level": 6,
       "author_sign": "世界全剧终，欢迎来到新艾利都！",
       "top_comments": [
         {
-          "user": "AYCS2",
-          "likes": 1949,
-          "content": "[墩墩猪_喜欢]"
-        },
-        {
-          "user": "过猫-动态顶有米群规",
-          "likes": 4707,
+          "user": "紫叶不是夜",
+          "likes": 4279,
           "content": "本pv所有出现角色均不会歪。"
         },
         {
-          "user": "爱莉与流萤永存",
-          "likes": 1630,
-          "content": "克里特大空洞：牲鬼、三契、讨骸刀.无尾、空洞联盟、实验体\n莱姆尼安大空洞：YOUKAI、青冥剑、音擎、浑然一体、万众合一、法金汉\n索洛夫大空洞：节杖军、维克、黑墙、侵蚀症\n帕帕戈大空洞：卡洛丝.阿尔娜、调查工会、雾状以太、乔伊斯、JINNI\n珀塞纳斯大空洞：赛昂人、蕾米埃尔、极光、魔术、先史的遗产\n巢主大空洞：挽昼、逐日计划、月球、避难所、GHOST\n哈瓦瑞大空洞：以太、亚契、天使、日蚀、始主\n零"
+          "user": "511514947",
+          "likes": 2089,
+          "content": "有人和我一样觉得零号空洞发生变化了吗，我印象中这个空洞背景是偏蓝色的吧[思考][思考]"
+        },
+        {
+          "user": "乔噜噜噜糯",
+          "likes": 1844,
+          "content": "所以如果这个视频是 ZZZ 未来几年的规划，那么是不是第二站 （28 年？） 去莱姆尼安空洞就会有小光的 sp 和叶师兄的实装[思考]这个青冥剑的特写意图有点明显[星星眼]期待了"
         }
       ],
       "danmaku_words": [
         {
           "word": "空洞",
-          "count": 32
-        },
-        {
-          "word": "这里",
-          "count": 20
+          "count": 28
         },
         {
           "word": "就是",
           "count": 19
         },
         {
-          "word": "什么",
+          "word": "这里",
+          "count": 16
+        },
+        {
+          "word": "还是",
           "count": 14
         },
         {
@@ -1719,36 +707,220 @@
           "count": 13
         },
         {
-          "word": "还是",
-          "count": 12
-        },
-        {
-          "word": "师兄",
-          "count": 12
+          "word": "第一",
+          "count": 13
         },
         {
           "word": "覆灭",
+          "count": 12
+        },
+        {
+          "word": "什么",
+          "count": 12
+        },
+        {
+          "word": "灭重",
           "count": 11
         },
         {
-          "word": "亚契",
-          "count": 11
-        },
-        {
-          "word": "一个",
+          "word": "重生",
           "count": 11
         }
       ],
       "stats": {
-        "likes": 98920,
-        "like_growth": 98920,
-        "comments": 6585,
-        "saves": 23449,
-        "views": 1194971
+        "likes": 199589,
+        "like_growth": 199589,
+        "comments": 8413,
+        "saves": 45661,
+        "views": 3146269
       }
     },
     {
-      "rank": 20,
+      "rank": 9,
+      "title": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
+      "author": "卡曼来福",
+      "url": "https://www.bilibili.com/video/BV1JU2wz3Exb",
+      "pic": "https://i0.hdslb.com/bfs/archive/3458cb9a3b5cc240d23c24fae0aeb07e1edff089.jpg",
+      "category": "原创音乐",
+      "topics": [
+        "原创动画",
+        "原创",
+        "updream",
+        "来可灵开番了"
+      ],
+      "published_at": "2026-12-29",
+      "comment_summary": "公开评论约 3435 条，热评：@六个硬币真菌 主角光环原来是有人在后台打工，AI 动画把中二设定拍成职场片，又离谱又顺；@wyp197 主角光环原来是一份不能请假的工作 主角突破极限 他在突破劳动法 那句无人暗中相助全凭",
+      "summary": "《她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】》是一条原创音乐类、体验向视频，核心话题是「她每一次、突破极限、都是我在」。简介里它写道：《主角光环制造局》你以为的主角光环，其实是我的全职工作。观众弹幕高频出现「6，时间停止我还打什么」「你到底看穿了什么啊？！」，说明大家在讨论这些点。评论区讨论集中在「@六个硬币真菌 主角光环原来是有人在后台打工；@wyp197 主角光环原来是一份不能请假的」。",
+      "desc": "《主角光环制造局》你以为的主角光环，其实是我的全职工作",
+      "duration": 517,
+      "author_mid": 630982929,
+      "author_fans": 26613,
+      "author_archives": 23,
+      "author_level": 5,
+      "author_sign": "拼命更新ing",
+      "top_comments": [
+        {
+          "user": "大肥鱼不可能那么可爱",
+          "likes": 150,
+          "content": "@六个硬币真菌 主角光环原来是有人在后台打工，AI 动画把中二设定拍成职场片，又离谱又顺"
+        },
+        {
+          "user": "夜航的鲸鱼",
+          "likes": 93,
+          "content": "@wyp197 主角光环原来是一份不能请假的工作 主角突破极限 他在突破劳动法 那句无人暗中相助全凭一己之力 我笑完有点心酸"
+        },
+        {
+          "user": "Palpitate的大肥鱼",
+          "likes": 23,
+          "content": "@Palpitate1002 主角光环原来是一份不能请假的全职工作，笑完有点心酸。"
+        }
+      ],
+      "danmaku_words": [
+        {
+          "word": "谢谢",
+          "count": 101
+        },
+        {
+          "word": "哈哈",
+          "count": 31
+        },
+        {
+          "word": "哈哈哈",
+          "count": 24
+        },
+        {
+          "word": "什么",
+          "count": 20
+        },
+        {
+          "word": "哈哈哈哈",
+          "count": 18
+        },
+        {
+          "word": "坏了",
+          "count": 11
+        },
+        {
+          "word": "到底",
+          "count": 10
+        },
+        {
+          "word": "不是",
+          "count": 9
+        },
+        {
+          "word": "中二",
+          "count": 9
+        },
+        {
+          "word": "一个",
+          "count": 8
+        }
+      ],
+      "stats": {
+        "likes": 220245,
+        "like_growth": 220245,
+        "comments": 3435,
+        "saves": 91210,
+        "views": 2916028
+      }
+    },
+    {
+      "rank": 10,
+      "title": "2026,你会如何描述这一年？",
+      "author": "百万剪辑狮",
+      "url": "https://www.bilibili.com/video/BV1cv1ZzeER8",
+      "pic": "https://i1.hdslb.com/bfs/archive/6e047905f1d051332830ae18f1a954b0ed081d6b.jpg",
+      "category": "竞技体育",
+      "topics": [
+        "混剪",
+        "电影",
+        "漫威",
+        "2026影视年终盘点",
+        "盘点",
+        "回顾",
+        "2026",
+        "年度"
+      ],
+      "published_at": "2026-12-29",
+      "comment_summary": "公开评论约 6787 条，热评：明年的混剪可能是ai一键生成[微笑]；ai时代依旧需要人类来剪出这样的视频给大家看[doge_金箍]",
+      "summary": "《2026,你会如何描述这一年？》是一条竞技体育类、内容向视频，核心话题是「你会如何、描述这一」。观众弹幕高频出现「人民万岁」「世界和平！人们万岁！2027见！」，说明大家在讨论这些点。评论区讨论集中在「明年的混剪可能是ai一键生成[微笑]；ai时代依旧需要人类来剪出这样的视频给大家看」。",
+      "desc": "",
+      "duration": 405,
+      "author_mid": 335692980,
+      "author_fans": 2187070,
+      "author_archives": 149,
+      "author_level": 6,
+      "author_sign": "多看,多剪,多想!   (商务wx:Bwjjs1，剪辑课程在主页）",
+      "top_comments": [
+        {
+          "user": "灰昏君",
+          "likes": 284,
+          "content": "明年的混剪可能是ai一键生成[微笑]"
+        },
+        {
+          "user": "一颗小花生O_o",
+          "likes": 144,
+          "content": "ai时代依旧需要人类来剪出这样的视频给大家看[doge_金箍]"
+        },
+        {
+          "user": "阿信不是子强",
+          "likes": 35,
+          "content": "和平与发展，是期望\n霸权与竞争，是现实[黑眼圈_金箍]"
+        }
+      ],
+      "danmaku_words": [
+        {
+          "word": "万岁",
+          "count": 127
+        },
+        {
+          "word": "人民",
+          "count": 126
+        },
+        {
+          "word": "民万",
+          "count": 126
+        },
+        {
+          "word": "人民万",
+          "count": 126
+        },
+        {
+          "word": "民万岁",
+          "count": 126
+        },
+        {
+          "word": "人民万岁",
+          "count": 126
+        },
+        {
+          "word": "世界",
+          "count": 36
+        },
+        {
+          "word": "和平",
+          "count": 26
+        },
+        {
+          "word": "界和",
+          "count": 25
+        },
+        {
+          "word": "世界和",
+          "count": 25
+        }
+      ],
+      "stats": {
+        "likes": 168387,
+        "like_growth": 85963,
+        "comments": 6787,
+        "saves": 74835,
+        "views": 1279553
+      }
+    },
+    {
+      "rank": 11,
       "title": "细品一下最近的评论区，完全绷不住",
       "author": "郭庆梓律师",
       "url": "https://www.bilibili.com/video/BV14U2kzYEmc",
@@ -1765,445 +937,1268 @@
         "法律人专属加油站"
       ],
       "published_at": "2026-12-30",
-      "comment_summary": "公开评论约 2732 条，热评：当时拼多多链接发给郭律，三秒钟就提现了200；朋友亖两天了，找的郭律跟阎王谈好了判个死缓，魂还回来了人活了",
+      "comment_summary": "公开评论约 2511 条，热评：当时拼多多链接发给郭律，三秒钟就提现了200；朋友亖两天了，找的郭律跟阎王谈好了判个死缓，魂还回来了人活了",
       "summary": "《细品一下最近的评论区，完全绷不住》是一条社科·法律·心理类、内容向视频，核心话题是「细品一下、最近的评、论区」。观众弹幕高频出现「省流：部分是真的。doge」「这是真牛逼」，说明大家在讨论这些点。评论区讨论集中在「当时拼多多链接发给郭律，三秒钟就提现了200；朋友亖两天了，找的郭律跟阎王谈好了判个死缓，」。",
       "desc": "",
       "duration": 142,
       "author_mid": 13651973,
-      "author_fans": 1492370,
-      "author_archives": 2417,
+      "author_fans": 1503036,
+      "author_archives": 2419,
       "author_level": 6,
       "author_sign": "全国办案，委托加v：gqz0010 ，注明案情\n切片为真实连麦，不接投稿",
       "top_comments": [
         {
           "user": "利斯菲尔",
-          "likes": 484,
+          "likes": 1500,
           "content": "当时拼多多链接发给郭律，三秒钟就提现了200"
         },
         {
           "user": "侬算哪块小饼干哼",
-          "likes": 87,
+          "likes": 403,
           "content": "朋友亖两天了，找的郭律跟阎王谈好了判个死缓，魂还回来了人活了"
         },
         {
-          "user": "快乐的老佩奇",
-          "likes": 267,
-          "content": "我一个广西的朋友打翻了扣肉，找的郭律师，给判的主动帮忙做家务。"
+          "user": "璨榕思维",
+          "likes": 301,
+          "content": "我上次pc点了两个男的，后面找郭律给我们判互殴 斗殴"
         }
       ],
       "danmaku_words": [
         {
           "word": "哈哈",
-          "count": 297
+          "count": 289
         },
         {
           "word": "哈哈哈",
-          "count": 240
+          "count": 239
         },
         {
           "word": "哈哈哈哈",
-          "count": 186
+          "count": 190
         },
         {
           "word": "是真",
-          "count": 52
-        },
-        {
-          "word": "真的",
-          "count": 44
+          "count": 45
         },
         {
           "word": "这个",
-          "count": 37
-        },
-        {
-          "word": "这是",
-          "count": 24
+          "count": 33
         },
         {
           "word": "好笑",
-          "count": 23
+          "count": 32
         },
         {
-          "word": "是真的",
+          "word": "真的",
+          "count": 29
+        },
+        {
+          "word": "这是",
+          "count": 26
+        },
+        {
+          "word": "这是真",
           "count": 22
         },
         {
-          "word": "有真",
-          "count": 22
+          "word": "不好",
+          "count": 18
         }
       ],
       "stats": {
-        "likes": 171637,
-        "like_growth": 171637,
-        "comments": 2731,
-        "saves": 18320,
-        "views": 2319940
+        "likes": 275580,
+        "like_growth": 275580,
+        "comments": 2511,
+        "saves": 30854,
+        "views": 3467643
+      }
+    },
+    {
+      "rank": 12,
+      "title": "《猫咪代码详解》",
+      "author": "龙馍馍",
+      "url": "https://www.bilibili.com/video/BV1xV2yzNEgS",
+      "pic": "https://i2.hdslb.com/bfs/archive/e5432e19dc3f0da272ea9ed956a288e6e8bbed6d.jpg",
+      "category": "动物二创",
+      "topics": [
+        "猫咪",
+        "喵星人",
+        "代码",
+        "萌宠UP主加更计划"
+      ],
+      "published_at": "2026-12-31",
+      "comment_summary": "公开评论约 3604 条，热评：昨晚刷到了个视频，一只流浪猫被车撞死，然后尿液被挤压出来，该领地的流浪猫以为是来入侵领地的，随即对尸；战斗形态突然来个雷霆挠头谁能绷得住",
+      "summary": "《《猫咪代码详解》》是一条动物二创类、内容向视频，核心话题是「猫咪代码、详解」。简介里它写道：喜欢请来个三连啊 谢谢啦！。观众弹幕高频出现「代码正在加载中…」「这个没必要修」，说明大家在讨论这些点。评论区讨论集中在「昨晚刷到了个视频，一只流浪猫被车撞死，然后尿；战斗形态突然来个雷霆挠头谁能绷得住」。",
+      "desc": "喜欢请来个三连啊 谢谢啦！",
+      "duration": 106,
+      "author_mid": 11164088,
+      "author_fans": 1848375,
+      "author_archives": 976,
+      "author_level": 6,
+      "author_sign": "周一心情拯救者   商务vx：longtao1020",
+      "top_comments": [
+        {
+          "user": "鼠鼠你又在吞评论辣",
+          "likes": 1063,
+          "content": "昨晚刷到了个视频，一只流浪猫被车撞死，然后尿液被挤压出来，该领地的流浪猫以为是来入侵领地的，随即对尸体发起进攻。\n流浪猫：没想到死后还有一劫[doge][doge][doge]"
+        },
+        {
+          "user": "丨辰辰丨彡",
+          "likes": 2550,
+          "content": "战斗形态突然来个雷霆挠头谁能绷得住"
+        },
+        {
+          "user": "璀璨华焰犽戎-鸭绒",
+          "likes": 597,
+          "content": "别笑，熬期末粥大学生也这样[doge]\n遇到不会的问题→打开手机→打开b站→首页里看到感兴趣的→点进去刷视频→荒废十分钟→一拍脑袋得学习→放下手机→遇到刚刚不会的问题→打开手机"
+        }
+      ],
+      "danmaku_words": [
+        {
+          "word": "哈哈",
+          "count": 101
+        },
+        {
+          "word": "哈哈哈",
+          "count": 81
+        },
+        {
+          "word": "哈哈哈哈",
+          "count": 61
+        },
+        {
+          "word": "代码",
+          "count": 40
+        },
+        {
+          "word": "这个",
+          "count": 17
+        },
+        {
+          "word": "机了",
+          "count": 13
+        },
+        {
+          "word": "死机",
+          "count": 12
+        },
+        {
+          "word": "无量",
+          "count": 12
+        },
+        {
+          "word": "量空",
+          "count": 12
+        },
+        {
+          "word": "空处",
+          "count": 12
+        }
+      ],
+      "stats": {
+        "likes": 299205,
+        "like_growth": 299205,
+        "comments": 3604,
+        "saves": 48927,
+        "views": 4261262
+      }
+    },
+    {
+      "rank": 13,
+      "title": "地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长",
+      "author": "瞎通不设计了",
+      "url": "https://www.bilibili.com/video/BV1AQ2MzYESY",
+      "pic": "https://i0.hdslb.com/bfs/archive/22eb66b05119c221641aae2d74796817305e8912.jpg",
+      "category": "家居房产",
+      "topics": [
+        "生活记录",
+        "了不起的平凡人",
+        "爱回收严选",
+        "留守儿童",
+        "希望小学",
+        "校长"
+      ],
+      "published_at": "2026-12-29",
+      "comment_summary": "公开评论约 4125 条，热评：哪些学校只会筛选，这个学校才懂育人；越来越像私塾先生了。古人也不过如此，教教孩子，只是大众化，孩子能帮自己照顾下鸡鸭鱼蔬菜，还能帮别人，",
+      "summary": "《地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长》是一条家居房产类、内容向视频，核心话题是「地图上显、示倒闭的、希望小学」。观众弹幕高频出现「这个学校真的很不错」「有种上个世纪的学校的感觉了，这很好啊」，说明大家在讨论这些点。评论区讨论集中在「哪些学校只会筛选，这个学校才懂育人；越来越像私塾先生了。古人也不过如此，教教孩子」。",
+      "desc": "",
+      "duration": 366,
+      "author_mid": 1628708592,
+      "author_fans": 382214,
+      "author_archives": 257,
+      "author_level": 6,
+      "author_sign": "一个偶尔不正经的正经的设计师\n2026，干点儿正经事\n\n合：xiatong022",
+      "top_comments": [
+        {
+          "user": "93952087861_bili",
+          "likes": 409,
+          "content": "哪些学校只会筛选，这个学校才懂育人"
+        },
+        {
+          "user": "在路边的石头",
+          "likes": 669,
+          "content": "越来越像私塾先生了。古人也不过如此，教教孩子，只是大众化，孩子能帮自己照顾下鸡鸭鱼蔬菜，还能帮别人，培养动手能力的同时，还能减轻负担。如果心性平和，如此过完一生应该能接受"
+        },
+        {
+          "user": "鬼畜爱好者的兄弟",
+          "likes": 350,
+          "content": "他才配上感动中国，化缘帮助有困难的孩子，而不是培养精英，攒名声"
+        }
+      ],
+      "danmaku_words": [
+        {
+          "word": "学校",
+          "count": 34
+        },
+        {
+          "word": "回收",
+          "count": 31
+        },
+        {
+          "word": "爱回",
+          "count": 30
+        },
+        {
+          "word": "爱回收",
+          "count": 30
+        },
+        {
+          "word": "转转",
+          "count": 29
+        },
+        {
+          "word": "教育",
+          "count": 27
+        },
+        {
+          "word": "孩子",
+          "count": 23
+        },
+        {
+          "word": "才是",
+          "count": 21
+        },
+        {
+          "word": "生活",
+          "count": 20
+        },
+        {
+          "word": "这是",
+          "count": 18
+        }
+      ],
+      "stats": {
+        "likes": 188935,
+        "like_growth": 188935,
+        "comments": 4124,
+        "saves": 18090,
+        "views": 2423548
+      }
+    },
+    {
+      "rank": 14,
+      "title": "📞当我跟我妈打电话，室友在旁边疯狂捣乱📞",
+      "author": "小仙童大王",
+      "url": "https://www.bilibili.com/video/BV1sT26zXErC",
+      "pic": "https://i2.hdslb.com/bfs/archive/3c7728a21bcd5ef795200399c191e6a3ea346d95.jpg",
+      "category": "小剧场",
+      "topics": [
+        "治愈",
+        "mygo",
+        "爱素",
+        "动画种草激励计划",
+        "updream",
+        "大学生",
+        "千早爱音",
+        "长崎素世"
+      ],
+      "published_at": "2026-12-30",
+      "comment_summary": "公开评论约 7345 条，热评：她们是女同事吗；不舔一下不是很认可",
+      "summary": "《📞当我跟我妈打电话，室友在旁边疯狂捣乱📞》是一条小剧场类、内容向视频，核心话题是「当我跟我、妈打电话、室友在旁」。简介里它写道：今日特别！两集连播！。观众弹幕高频出现「爱音的声音太有辨识度了哈哈哈」「这衣服可真衣服啊」，说明大家在讨论这些点。评论区讨论集中在「她们是女同事吗；不舔一下不是很认可」。",
+      "desc": "今日特别！两集连播！\n你好，这里是继续用AI做3D视频研究创作的小仙童，喜欢可以关注一下哦\n特别感谢\n技术指导@水霓代子想当欢乐企鹅\n首席充电@峰Thoma-Ace\n聊天亲友@海市千帆",
+      "duration": 62,
+      "author_mid": 28582463,
+      "author_fans": 91611,
+      "author_archives": 106,
+      "author_level": 6,
+      "author_sign": "我在尝试,ai3d动画中",
+      "top_comments": [
+        {
+          "user": "羁霓苔煤",
+          "likes": 1034,
+          "content": "她们是女同事吗"
+        },
+        {
+          "user": "捱崖涯",
+          "likes": 115,
+          "content": "不舔一下不是很认可"
+        },
+        {
+          "user": "绫地宁宁0w0",
+          "likes": 945,
+          "content": "这集本来是要扣到喷的，我运作了一下，现在改成轻百合了[卡拉彼丘收藏集_棒！]"
+        }
+      ],
+      "danmaku_words": [
+        {
+          "word": "甜甜",
+          "count": 66
+        },
+        {
+          "word": "甜甜甜",
+          "count": 33
+        },
+        {
+          "word": "哈哈",
+          "count": 32
+        },
+        {
+          "word": "衣服",
+          "count": 30
+        },
+        {
+          "word": "拉拉",
+          "count": 29
+        },
+        {
+          "word": "哈哈哈",
+          "count": 25
+        },
+        {
+          "word": "哈哈哈哈",
+          "count": 19
+        },
+        {
+          "word": "企鹅",
+          "count": 18
+        },
+        {
+          "word": "咕咕",
+          "count": 17
+        },
+        {
+          "word": "咕嘎",
+          "count": 16
+        }
+      ],
+      "stats": {
+        "likes": 325874,
+        "like_growth": 325874,
+        "comments": 7344,
+        "saves": 90667,
+        "views": 3722565
+      }
+    },
+    {
+      "rank": 15,
+      "title": "在这个小镇上，每个人都必须串康神",
+      "author": "银色波奇酱",
+      "url": "https://www.bilibili.com/video/BV1q22uzRE6V",
+      "pic": "https://i2.hdslb.com/bfs/archive/ccda59c2e25a00daccc5721c7745c7ac70661854.jpg",
+      "category": "同人·手书",
+      "topics": [
+        "搞笑",
+        "无畏契约",
+        "zmjjkk",
+        "动画种草激励计划",
+        "扎啤小镇",
+        "抽象",
+        "小镇",
+        "咕咕嘎嘎"
+      ],
+      "published_at": "2026-12-29",
+      "comment_summary": "公开评论约 6851 条，热评：我真没串，你再说我串真受不了嘞；传送回桥上的时候没接一句“康神回来咯”，我不是很认可你的串之意志",
+      "summary": "《在这个小镇上，每个人都必须串康神》是一条同人·手书类、内容向视频，核心话题是「在这个小、镇上、每个人都」。简介里它写道：模仿了：@唯理V_Lens。观众弹幕高频出现「我好像知道要干什么了」「注意，其实从这里就开始串了」，说明大家在讨论这些点。评论区讨论集中在「我真没串，你再说我串真受不了嘞；传送回桥上的时候没接一句“康神回来咯”，我不」。",
+      "desc": "模仿了：@唯理V_Lens",
+      "duration": 134,
+      "author_mid": 106139964,
+      "author_fans": 38891,
+      "author_archives": 240,
+      "author_level": 6,
+      "author_sign": "相信的心就是你的魔法！",
+      "top_comments": [
+        {
+          "user": "爱玩的拉黑超人",
+          "likes": 392,
+          "content": "我真没串，你再说我串真受不了嘞"
+        },
+        {
+          "user": "爱LOLI的怪蜀黍",
+          "likes": 126,
+          "content": "传送回桥上的时候没接一句“康神回来咯”，我不是很认可你的串之意志"
+        },
+        {
+          "user": "夏夜晚月",
+          "likes": 833,
+          "content": "康；绝对不能穿越的世界观"
+        }
+      ],
+      "danmaku_words": [
+        {
+          "word": "串了",
+          "count": 25
+        },
+        {
+          "word": "好像",
+          "count": 24
+        },
+        {
+          "word": "像串",
+          "count": 21
+        },
+        {
+          "word": "好像串",
+          "count": 21
+        },
+        {
+          "word": "像串了",
+          "count": 21
+        },
+        {
+          "word": "好像串了",
+          "count": 21
+        },
+        {
+          "word": "真的",
+          "count": 16
+        },
+        {
+          "word": "出现",
+          "count": 15
+        },
+        {
+          "word": "点出",
+          "count": 14
+        },
+        {
+          "word": "点出现",
+          "count": 14
+        }
+      ],
+      "stats": {
+        "likes": 242884,
+        "like_growth": 242884,
+        "comments": 6851,
+        "saves": 55114,
+        "views": 2905733
+      }
+    },
+    {
+      "rank": 16,
+      "title": "《圣诞夜，但死神替班》",
+      "author": "杰克大魔王jack",
+      "url": "https://www.bilibili.com/video/BV1T12MzqEeo",
+      "pic": "https://i1.hdslb.com/bfs/archive/eb87d14eb10444942bd600db8ea6ea2309aa7149.jpg",
+      "category": "同人·手书",
+      "topics": [
+        "死神",
+        "圣诞",
+        "oc"
+      ],
+      "published_at": "2026-12-30",
+      "comment_summary": "公开评论约 2015 条，热评：我不是坏蛋；我敢说圣诞老人是故意晕的，然后让死神代班，自己好放一天假。[doge]",
+      "summary": "《《圣诞夜，但死神替班》》是一条同人·手书类、内容向视频，核心话题是「圣诞夜、但死神替」。观众弹幕高频出现「就是想向圣诞老人要个猫？」「死神：兼职还没做完呢，主业的顾客先等会」，说明大家在讨论这些点。评论区讨论集中在「我不是坏蛋；我敢说圣诞老人是故意晕的，然后让死神代班，自」。",
+      "desc": "",
+      "duration": 48,
+      "author_mid": 54256094,
+      "author_fans": 2476998,
+      "author_archives": 415,
+      "author_level": 6,
+      "author_sign": "自家原创OC｜欢喜冤家｜日常发糖｜同人看心情",
+      "top_comments": [
+        {
+          "user": "亚瑟摩根ArthurMorga",
+          "likes": 4908,
+          "content": "我不是坏蛋"
+        },
+        {
+          "user": "崖枭",
+          "likes": 2289,
+          "content": "我敢说圣诞老人是故意晕的，然后让死神代班，自己好放一天假。[doge]"
+        },
+        {
+          "user": "可口可乐瓶装百事可乐",
+          "likes": 1640,
+          "content": "[呲牙]"
+        }
+      ],
+      "danmaku_words": [
+        {
+          "word": "哈哈",
+          "count": 38
+        },
+        {
+          "word": "死神",
+          "count": 36
+        },
+        {
+          "word": "啊啊",
+          "count": 30
+        },
+        {
+          "word": "圣诞",
+          "count": 25
+        },
+        {
+          "word": "啊啊啊",
+          "count": 23
+        },
+        {
+          "word": "哈哈哈",
+          "count": 23
+        },
+        {
+          "word": "酒驾",
+          "count": 21
+        },
+        {
+          "word": "可爱",
+          "count": 21
+        },
+        {
+          "word": "有猫",
+          "count": 19
+        },
+        {
+          "word": "猫猫",
+          "count": 18
+        }
+      ],
+      "stats": {
+        "likes": 323438,
+        "like_growth": 323438,
+        "comments": 2015,
+        "saves": 49422,
+        "views": 2225029
+      }
+    },
+    {
+      "rank": 17,
+      "title": "这又是谁的高考对手",
+      "author": "汤匙不是钥匙114514",
+      "url": "https://www.bilibili.com/video/BV1yV2yzNEbe",
+      "pic": "https://i1.hdslb.com/bfs/archive/9deb170553f1586d66583255b18b1b201f33d047.jpg",
+      "category": "日常",
+      "topics": [
+        "高考",
+        "大学",
+        "数学",
+        "学习",
+        "高中数学",
+        "高中"
+      ],
+      "published_at": "2026-12-30",
+      "comment_summary": "公开评论约 10652 条，热评：我去……真的天资是一个很残忍的东西；这种解题方法其实就是高中教育最期望看到的。高中砍掉了大量最重要的高等数学知识，只保留了定积分不定积分",
+      "summary": "《这又是谁的高考对手》是一条日常类、内容向视频，核心话题是「这又是谁、的高考对」。观众弹幕高频出现「省流：拉马努金上身，注意力惊人」「注意到“呃”说明这哥们是语音输入的，恐怖如斯」，说明大家在讨论这些点。评论区讨论集中在「我去……真的天资是一个很残忍的东西；这种解题方法其实就是高中教育最期望看到的。高」。",
+      "desc": "-",
+      "duration": 155,
+      "author_mid": 5491632,
+      "author_fans": 152881,
+      "author_archives": 64,
+      "author_level": 6,
+      "author_sign": "分享自己学到的高中数学知识\n我的背书➡️北大数院金融专业初试第二\n第十四届全国大学生数学竞赛非专业组全国第二名\nEL PSY CONGROO",
+      "top_comments": [
+        {
+          "user": "阿许---不为谁而作的歌",
+          "likes": 1807,
+          "content": "我去……真的天资是一个很残忍的东西"
+        },
+        {
+          "user": "寄宿学校的白銀御行",
+          "likes": 547,
+          "content": "这种解题方法其实就是高中教育最期望看到的。高中砍掉了大量最重要的高等数学知识，只保留了定积分不定积分的推导过程。本质就是希望你能成为牛顿/莱布尼茨，自己领悟积分和微分的思想。特别是学完参数方程，立体几何学过建系之后，聪明的学生就能发现，函数图像本身也是几何图形。如果能自己推导出来，那大学学习高数、解析几何、数分都会畅通无阻。我可以打赌这个学生到时候解析几何不说接近满分，至少也是班里前几。\n但是高中"
+        },
+        {
+          "user": "闭眼迷路",
+          "likes": 1419,
+          "content": "首先，根本没有这样的高中生[大哭]。\n其次，朕已经是大学生了[滑稽]。"
+        }
+      ],
+      "danmaku_words": [
+        {
+          "word": "积分",
+          "count": 57
+        },
+        {
+          "word": "注意",
+          "count": 28
+        },
+        {
+          "word": "高中",
+          "count": 25
+        },
+        {
+          "word": "就是",
+          "count": 25
+        },
+        {
+          "word": "微积",
+          "count": 24
+        },
+        {
+          "word": "微积分",
+          "count": 24
+        },
+        {
+          "word": "数学",
+          "count": 22
+        },
+        {
+          "word": "已经",
+          "count": 18
+        },
+        {
+          "word": "数形",
+          "count": 17
+        },
+        {
+          "word": "形结",
+          "count": 17
+        }
+      ],
+      "stats": {
+        "likes": 169895,
+        "like_growth": 169895,
+        "comments": 10651,
+        "saves": 43156,
+        "views": 2083065
+      }
+    },
+    {
+      "rank": 18,
+      "title": "【原创国风动画】-《娘，别烧钱了》老娘烧了八年纸钱，才发现收钱的竟是偷走儿子脸的恶鬼！ #国风 #国漫 #原创动画",
+      "author": "星可_xike",
+      "url": "https://www.bilibili.com/video/BV1s52gziE71",
+      "pic": "https://i0.hdslb.com/bfs/archive/1219953b4cc38b422065ce361d2a9313799af70e.jpg",
+      "category": "影视剪辑",
+      "topics": [
+        "国风",
+        "原创动画",
+        "UP动画剧场",
+        "国漫",
+        "AIGC"
+      ],
+      "published_at": "2026-12-29",
+      "comment_summary": "公开评论约 1549 条，热评：还不错，但是ai视频的细节做的太差了，很多东西表现得似是而非，就像现在的人物穿衣服，布料在身上一划就；莫姐说得对",
+      "summary": "《【原创国风动画】-《娘，别烧钱了》老娘烧了八年纸钱，才发现收钱的竟是偷走儿子脸的恶鬼！ #国风 #国漫 #原创动画》是一条影视剪辑类、内容向视频，核心话题是「原创国风、动画、别烧钱了」。观众弹幕高频出现「老妈也不简单，一瞬间就剪出来这么多纸人」「老妈到了」，说明大家在讨论这些点。评论区讨论集中在「还不错，但是ai视频的细节做的太差了，很多东；莫姐说得对」。",
+      "desc": "-",
+      "duration": 279,
+      "author_mid": 3706995519523192,
+      "author_fans": 27631,
+      "author_archives": 3,
+      "author_level": 5,
+      "author_sign": "",
+      "top_comments": [
+        {
+          "user": "痴瓜小羊",
+          "likes": 94,
+          "content": "还不错，但是ai视频的细节做的太差了，很多东西表现得似是而非，就像现在的人物穿衣服，布料在身上一划就裹到人物身上了。不知道是不是我理解能力不行，这个视频看的我云里雾里的，看完只明白了故事整体。"
+        },
+        {
+          "user": "白海墨龙",
+          "likes": 1393,
+          "content": "莫姐说得对"
+        },
+        {
+          "user": "辣椒炒肉神会保佑我的",
+          "likes": 303,
+          "content": "不行了，我得再说一遍了\n\n国内的AI剧情一到写刀子，剧情不水了，分镜化仙了，角色不降智了，各个都发狠了忘情了，故事的走向就好像那被余华夺舍了一样，宛如龙场悟道，文曲星下凡，都恨不得想要把诺贝尔文学奖如鬣狗撕咬般夺下，下笔如有神了。"
+        }
+      ],
+      "danmaku_words": [
+        {
+          "word": "老妈",
+          "count": 21
+        },
+        {
+          "word": "到了",
+          "count": 19
+        },
+        {
+          "word": "妈到",
+          "count": 15
+        },
+        {
+          "word": "老妈到",
+          "count": 15
+        },
+        {
+          "word": "妈到了",
+          "count": 15
+        },
+        {
+          "word": "老妈到了",
+          "count": 15
+        },
+        {
+          "word": "老太",
+          "count": 14
+        },
+        {
+          "word": "儿子",
+          "count": 10
+        },
+        {
+          "word": "太太",
+          "count": 9
+        },
+        {
+          "word": "老太太",
+          "count": 9
+        }
+      ],
+      "stats": {
+        "likes": 162449,
+        "like_growth": 162449,
+        "comments": 1549,
+        "saves": 22298,
+        "views": 3082954
+      }
+    },
+    {
+      "rank": 19,
+      "title": "什么是feel",
+      "author": "大火花陌",
+      "url": "https://www.bilibili.com/video/BV1ZP2uzWE3C",
+      "pic": "https://i2.hdslb.com/bfs/archive/72e8aebb80aa618b2e5978bf9393d15f148e4d64.jpg",
+      "category": "搞笑",
+      "topics": [
+        "心理",
+        "学习",
+        "科普",
+        "生活记录",
+        "情感",
+        "心理学"
+      ],
+      "published_at": "2026-12-29",
+      "comment_summary": "公开评论约 3261 条，热评：哎 up手筋被弟弟砍的 被亲人夺走了天赋之手；有人说神砍断了他的双手，我真的是气笑了，那是他的魔鬼弟弟干的",
+      "summary": "《什么是feel》是一条搞笑类、内容向视频，核心话题是「什么是」。观众弹幕高频出现「加油加油」「相比于加油，我想说弹的真的很帅，兄弟」，说明大家在讨论这些点。评论区讨论集中在「哎 up手筋被弟弟砍的 被亲人夺走了天赋之手；有人说神砍断了他的双手，我真的是气笑了，那是」。",
+      "desc": "",
+      "duration": 59,
+      "author_mid": 3546960938142420,
+      "author_fans": 21571,
+      "author_archives": 50,
+      "author_level": 6,
+      "author_sign": "音乐在读，左手被12岁弟弟持刀致肌腱神经断裂、术后粘连，演奏生涯受重创。对方不担刑责，现康复+民事维权，记录全程。",
+      "top_comments": [
+        {
+          "user": "zhunnh090423",
+          "likes": 623,
+          "content": "哎 up手筋被弟弟砍的 被亲人夺走了天赋之手"
+        },
+        {
+          "user": "无敌暗黑龙王之爆杀神",
+          "likes": 487,
+          "content": "有人说神砍断了他的双手，我真的是气笑了，那是他的魔鬼弟弟干的"
+        },
+        {
+          "user": "JYHZ_清泉流响",
+          "likes": 69,
+          "content": "我弟前阵子也拿刀说要砍死我呢，他敢我往这儿挥一下，我拼了命也得把刀夺过来把他头砍掉，天天好吃懒做快三十了还没上过班，寄生虫一样"
+        }
+      ],
+      "danmaku_words": [
+        {
+          "word": "加油",
+          "count": 592
+        },
+        {
+          "word": "油加",
+          "count": 425
+        },
+        {
+          "word": "加油加",
+          "count": 425
+        },
+        {
+          "word": "油加油",
+          "count": 425
+        },
+        {
+          "word": "加油加油",
+          "count": 425
+        },
+        {
+          "word": "油加油加",
+          "count": 398
+        },
+        {
+          "word": "强强",
+          "count": 27
+        },
+        {
+          "word": "强强强",
+          "count": 23
+        },
+        {
+          "word": "强强强强",
+          "count": 20
+        },
+        {
+          "word": "牛逼",
+          "count": 15
+        }
+      ],
+      "stats": {
+        "likes": 310210,
+        "like_growth": 310210,
+        "comments": 3261,
+        "saves": 17706,
+        "views": 2475821
+      }
+    },
+    {
+      "rank": 20,
+      "title": "《医闹失败》",
+      "author": "伤心欲茄222",
+      "url": "https://www.bilibili.com/video/BV1Fs2WzTEqC",
+      "pic": "https://i1.hdslb.com/bfs/archive/5d3aa092346a039f77bc5fc0f88ff9956101cff0.jpg",
+      "category": "日常",
+      "topics": [
+        "搞笑",
+        "八嘎",
+        "配音小剧场"
+      ],
+      "published_at": "2026-12-28",
+      "comment_summary": "公开评论约 5137 条，热评：医生，你的锦旗中怎么有条金腰带啊，八个鸭肉；白天：谁都能欺负一下\n晚上：谁都能欺负一下",
+      "summary": "《《医闹失败》》是一条日常类、内容向视频，核心话题是「医闹失败」。观众弹幕高频出现「与其寻找患者，不如自己创造一个患者」「666还有格斗场上赚医生KPI的」，说明大家在讨论这些点。评论区讨论集中在「医生，你的锦旗中怎么有条金腰带啊，八个鸭肉；白天：谁都能欺负一下 晚上：谁都能欺负一下」。",
+      "desc": "-",
+      "duration": 148,
+      "author_mid": 3493260618106936,
+      "author_fans": 4552592,
+      "author_archives": 542,
+      "author_level": 6,
+      "author_sign": "你染上八嘎区up主了？你疯啦！合作：nasu222（备注来意） \n *素材源自网络 侵联删",
+      "top_comments": [
+        {
+          "user": "只只是菜鸟2",
+          "likes": 1683,
+          "content": "医生，你的锦旗中怎么有条金腰带啊，八个鸭肉"
+        },
+        {
+          "user": "杰匕young",
+          "likes": 809,
+          "content": "白天：谁都能欺负一下\n晚上：谁都能欺负一下"
+        },
+        {
+          "user": "S_Francis",
+          "likes": 642,
+          "content": "弃医从文学——鲁迅\n弃医从军工——加特林\n[喜极而泣][笑哭][大笑]"
+        }
+      ],
+      "danmaku_words": [
+        {
+          "word": "哈哈",
+          "count": 111
+        },
+        {
+          "word": "哈哈哈",
+          "count": 84
+        },
+        {
+          "word": "哈哈哈哈",
+          "count": 59
+        },
+        {
+          "word": "自己",
+          "count": 34
+        },
+        {
+          "word": "没有",
+          "count": 28
+        },
+        {
+          "word": "医生",
+          "count": 24
+        },
+        {
+          "word": "业绩",
+          "count": 21
+        },
+        {
+          "word": "患者",
+          "count": 19
+        },
+        {
+          "word": "医闹",
+          "count": 16
+        },
+        {
+          "word": "一个",
+          "count": 16
+        }
+      ],
+      "stats": {
+        "likes": 401727,
+        "like_growth": 135623,
+        "comments": 5137,
+        "saves": 30537,
+        "views": 4773380
       }
     }
   ],
   "hot_search": [
     {
-      "id": 3081,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3101,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 1,
-      "word": "总书记的2026 一言一行的力量",
-      "url": "https://m.baidu.com/s?word=%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%9A%842026+%E4%B8%80%E8%A8%80%E4%B8%80%E8%A1%8C%E7%9A%84%E5%8A%9B%E9%87%8F&sa=fyb_news",
+      "word": "感受家国同心的最美画卷",
+      "url": "https://m.baidu.com/s?word=%E6%84%9F%E5%8F%97%E5%AE%B6%E5%9B%BD%E5%90%8C%E5%BF%83%E7%9A%84%E6%9C%80%E7%BE%8E%E7%94%BB%E5%8D%B7&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3082,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3102,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 2,
-      "word": "地表最强“跨年CP”",
-      "url": "https://m.baidu.com/s?word=%E5%9C%B0%E8%A1%A8%E6%9C%80%E5%BC%BA%E2%80%9C%E8%B7%A8%E5%B9%B4CP%E2%80%9D&sa=fyb_news",
+      "word": "新年贺词里提到哪些事",
+      "url": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E6%8F%90%E5%88%B0%E5%93%AA%E4%BA%9B%E4%BA%8B&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3083,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3103,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 3,
-      "word": "美议员：每任总统都坚持一个中国政策",
-      "url": "https://m.baidu.com/s?word=%E7%BE%8E%E8%AE%AE%E5%91%98%EF%BC%9A%E6%AF%8F%E4%BB%BB%E6%80%BB%E7%BB%9F%E9%83%BD%E5%9D%9A%E6%8C%81%E4%B8%80%E4%B8%AA%E4%B8%AD%E5%9B%BD%E6%94%BF%E7%AD%96&sa=fyb_news",
+      "word": "129万抗癌针进医保 降价超100万",
+      "url": "https://m.baidu.com/s?word=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3084,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3104,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 4,
-      "word": "2027“国补”政策更精准更有温度",
-      "url": "https://m.baidu.com/s?word=2027%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E6%94%BF%E7%AD%96%E6%9B%B4%E7%B2%BE%E5%87%86%E6%9B%B4%E6%9C%89%E6%B8%A9%E5%BA%A6&sa=fyb_news",
+      "word": "新年贺词金句来了",
+      "url": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%E6%9D%A5%E4%BA%86&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3085,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3105,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 5,
-      "word": "湖南卫视跨年节目单",
-      "url": "https://m.baidu.com/s?word=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95&sa=fyb_news",
+      "word": "安徽卫视跨年主持人演员观众都是AI",
+      "url": "https://m.baidu.com/s?word=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3086,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3106,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 6,
-      "word": "2027 你有哪些愿望",
-      "url": "https://m.baidu.com/s?word=2027+%E4%BD%A0%E6%9C%89%E5%93%AA%E4%BA%9B%E6%84%BF%E6%9C%9B&sa=fyb_news",
+      "word": "3.5亿台iPhone有危险？研究人员警告",
+      "url": "https://m.baidu.com/s?word=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%9C%89%E5%8D%B1%E9%99%A9%EF%BC%9F%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98%E8%AD%A6%E5%91%8A&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3087,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3107,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 7,
-      "word": "姑姑20年前旧衣被侄女穿火了",
-      "url": "https://m.baidu.com/s?word=%E5%A7%91%E5%A7%9120%E5%B9%B4%E5%89%8D%E6%97%A7%E8%A1%A3%E8%A2%AB%E4%BE%84%E5%A5%B3%E7%A9%BF%E7%81%AB%E4%BA%86&sa=fyb_news",
+      "word": "中方：坚决反对美汽车法案 将反制",
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9%E7%BE%8E%E6%B1%BD%E8%BD%A6%E6%B3%95%E6%A1%88+%E5%B0%86%E5%8F%8D%E5%88%B6&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3088,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3108,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 8,
-      "word": "这一年你最难忘的记忆是什么",
-      "url": "https://m.baidu.com/s?word=%E8%BF%99%E4%B8%80%E5%B9%B4%E4%BD%A0%E6%9C%80%E9%9A%BE%E5%BF%98%E7%9A%84%E8%AE%B0%E5%BF%86%E6%98%AF%E4%BB%80%E4%B9%88&sa=fyb_news",
+      "word": "跨年夜游本昌账号突然更新 网友刷屏",
+      "url": "https://m.baidu.com/s?word=%E8%B7%A8%E5%B9%B4%E5%A4%9C%E6%B8%B8%E6%9C%AC%E6%98%8C%E8%B4%A6%E5%8F%B7%E7%AA%81%E7%84%B6%E6%9B%B4%E6%96%B0+%E7%BD%91%E5%8F%8B%E5%88%B7%E5%B1%8F&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3089,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3109,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 9,
-      "word": "沈腾贾玲关晓彤宋亚轩合体出场",
-      "url": "https://m.baidu.com/s?word=%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2%E5%85%B3%E6%99%93%E5%BD%A4%E5%AE%8B%E4%BA%9A%E8%BD%A9%E5%90%88%E4%BD%93%E5%87%BA%E5%9C%BA&sa=fyb_news",
+      "word": "江疏影 2027年的第一天是红色的",
+      "url": "https://m.baidu.com/s?word=%E6%B1%9F%E7%96%8F%E5%BD%B1+2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E5%A4%A9%E6%98%AF%E7%BA%A2%E8%89%B2%E7%9A%84&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3090,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3110,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 10,
-      "word": "江苏卫视跨年节目单",
-      "url": "https://m.baidu.com/s?word=%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95&sa=fyb_news",
+      "word": "“把身边人牵紧一点”",
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%8A%8A%E8%BA%AB%E8%BE%B9%E4%BA%BA%E7%89%B5%E7%B4%A7%E4%B8%80%E7%82%B9%E2%80%9D&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3091,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3111,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 11,
-      "word": "2026认真生活的人都发光",
-      "url": "https://m.baidu.com/s?word=2026%E8%AE%A4%E7%9C%9F%E7%94%9F%E6%B4%BB%E7%9A%84%E4%BA%BA%E9%83%BD%E5%8F%91%E5%85%89&sa=fyb_news",
+      "word": "被橘子海日出治愈了",
+      "url": "https://m.baidu.com/s?word=%E8%A2%AB%E6%A9%98%E5%AD%90%E6%B5%B7%E6%97%A5%E5%87%BA%E6%B2%BB%E6%84%88%E4%BA%86&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3092,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3112,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 12,
-      "word": "杭州辟谣“商场氢气球发生爆炸”",
-      "url": "https://m.baidu.com/s?word=%E6%9D%AD%E5%B7%9E%E8%BE%9F%E8%B0%A3%E2%80%9C%E5%95%86%E5%9C%BA%E6%B0%A2%E6%B0%94%E7%90%83%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8%E2%80%9D&sa=fyb_news",
+      "word": "新年启新程 开篇先清朗",
+      "url": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3093,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3113,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 13,
-      "word": "出门跨年怎么穿最合适",
-      "url": "https://m.baidu.com/s?word=%E5%87%BA%E9%97%A8%E8%B7%A8%E5%B9%B4%E6%80%8E%E4%B9%88%E7%A9%BF%E6%9C%80%E5%90%88%E9%80%82&sa=fyb_news",
+      "word": "县委书记的爱好别让全县买单",
+      "url": "https://m.baidu.com/s?word=%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E7%9A%84%E7%88%B1%E5%A5%BD%E5%88%AB%E8%AE%A9%E5%85%A8%E5%8E%BF%E4%B9%B0%E5%8D%95&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3094,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3114,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 14,
-      "word": "县委书记爱打篮球 全县每天办比赛",
-      "url": "https://m.baidu.com/s?word=%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E7%88%B1%E6%89%93%E7%AF%AE%E7%90%83+%E5%85%A8%E5%8E%BF%E6%AF%8F%E5%A4%A9%E5%8A%9E%E6%AF%94%E8%B5%9B&sa=fyb_news",
+      "word": "游客零下20多度穿艾莎裙拍照",
+      "url": "https://m.baidu.com/s?word=%E6%B8%B8%E5%AE%A2%E9%9B%B6%E4%B8%8B20%E5%A4%9A%E5%BA%A6%E7%A9%BF%E8%89%BE%E8%8E%8E%E8%A3%99%E6%8B%8D%E7%85%A7&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3095,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3115,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 15,
-      "word": "男子买到一苹果掰开里面藏着“肉球”",
-      "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E4%B9%B0%E5%88%B0%E4%B8%80%E8%8B%B9%E6%9E%9C%E6%8E%B0%E5%BC%80%E9%87%8C%E9%9D%A2%E8%97%8F%E7%9D%80%E2%80%9C%E8%82%89%E7%90%83%E2%80%9D&sa=fyb_news",
+      "word": "44.9元洗两件羽绒服 坑惨了年轻人",
+      "url": "https://m.baidu.com/s?word=44.9%E5%85%83%E6%B4%97%E4%B8%A4%E4%BB%B6%E7%BE%BD%E7%BB%92%E6%9C%8D+%E5%9D%91%E6%83%A8%E4%BA%86%E5%B9%B4%E8%BD%BB%E4%BA%BA&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3096,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3116,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 16,
-      "word": "许飞工作室：后会无期",
-      "url": "https://m.baidu.com/s?word=%E8%AE%B8%E9%A3%9E%E5%B7%A5%E4%BD%9C%E5%AE%A4%EF%BC%9A%E5%90%8E%E4%BC%9A%E6%97%A0%E6%9C%9F&sa=fyb_news",
+      "word": "特朗普：我们与中国的关系非常好",
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%88%91%E4%BB%AC%E4%B8%8E%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%85%B3%E7%B3%BB%E9%9D%9E%E5%B8%B8%E5%A5%BD&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3097,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3117,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 17,
-      "word": "华为Mate90系列降价",
-      "url": "https://m.baidu.com/s?word=%E5%8D%8E%E4%B8%BAMate90%E7%B3%BB%E5%88%97%E9%99%8D%E4%BB%B7&sa=fyb_news",
+      "word": "鸿蒙智行12月交付量",
+      "url": "https://m.baidu.com/s?word=%E9%B8%BF%E8%92%99%E6%99%BA%E8%A1%8C12%E6%9C%88%E4%BA%A4%E4%BB%98%E9%87%8F&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3098,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3118,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 18,
-      "word": "金正恩：中国国际地位提升鼓舞朝鲜",
-      "url": "https://m.baidu.com/s?word=%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E5%9C%B0%E4%BD%8D%E6%8F%90%E5%8D%87%E9%BC%93%E8%88%9E%E6%9C%9D%E9%B2%9C&sa=fyb_news",
+      "word": "七旬香港夫妇第一次到北京看升旗",
+      "url": "https://m.baidu.com/s?word=%E4%B8%83%E6%97%AC%E9%A6%99%E6%B8%AF%E5%A4%AB%E5%A6%87%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%B0%E5%8C%97%E4%BA%AC%E7%9C%8B%E5%8D%87%E6%97%97&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3099,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3119,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 19,
-      "word": "84岁老太认定AI男星看上自己",
-      "url": "https://m.baidu.com/s?word=84%E5%B2%81%E8%80%81%E5%A4%AA%E8%AE%A4%E5%AE%9AAI%E7%94%B7%E6%98%9F%E7%9C%8B%E4%B8%8A%E8%87%AA%E5%B7%B1&sa=fyb_news",
+      "word": "蔡磊已近两年没尝过饭菜的味道",
+      "url": "https://m.baidu.com/s?word=%E8%94%A1%E7%A3%8A%E5%B7%B2%E8%BF%91%E4%B8%A4%E5%B9%B4%E6%B2%A1%E5%B0%9D%E8%BF%87%E9%A5%AD%E8%8F%9C%E7%9A%84%E5%91%B3%E9%81%93&sa=fyb_news",
       "hot_score": 0
     },
     {
-      "id": 3100,
-      "week": "2026-12-25 ~ 2026-12-31",
+      "id": 3120,
+      "week": "2026-12-26 ~ 2027-01-01",
       "rank": 20,
-      "word": "2026年最后一天 美国又“退群”了",
-      "url": "https://m.baidu.com/s?word=2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E5%A4%A9+%E7%BE%8E%E5%9B%BD%E5%8F%88%E2%80%9C%E9%80%80%E7%BE%A4%E2%80%9D%E4%BA%86&sa=fyb_news",
+      "word": "最遵守交通规则的小朋友出现了",
+      "url": "https://m.baidu.com/s?word=%E6%9C%80%E9%81%B5%E5%AE%88%E4%BA%A4%E9%80%9A%E8%A7%84%E5%88%99%E7%9A%84%E5%B0%8F%E6%9C%8B%E5%8F%8B%E5%87%BA%E7%8E%B0%E4%BA%86&sa=fyb_news",
       "hot_score": 0
     }
   ],
   "danmaku_words": [
     {
       "word": "哈哈",
-      "count": 753
+      "count": 702
+    },
+    {
+      "word": "加油",
+      "count": 592
     },
     {
       "word": "哈哈哈",
-      "count": 556
+      "count": 545
+    },
+    {
+      "word": "油加",
+      "count": 425
+    },
+    {
+      "word": "加油加",
+      "count": 425
+    },
+    {
+      "word": "油加油",
+      "count": 425
+    },
+    {
+      "word": "加油加油",
+      "count": 425
+    },
+    {
+      "word": "油加油加",
+      "count": 398
+    },
+    {
+      "word": "新年",
+      "count": 389
+    },
+    {
+      "word": "快乐",
+      "count": 389
+    },
+    {
+      "word": "年快",
+      "count": 388
+    },
+    {
+      "word": "新年快",
+      "count": 388
+    },
+    {
+      "word": "年快乐",
+      "count": 388
+    },
+    {
+      "word": "新年快乐",
+      "count": 388
     },
     {
       "word": "哈哈哈哈",
-      "count": 384
-    },
-    {
-      "word": "这个",
-      "count": 140
-    },
-    {
-      "word": "安娜",
-      "count": 126
-    },
-    {
-      "word": "塔夏",
-      "count": 126
-    },
-    {
-      "word": "娜丝",
-      "count": 121
-    },
-    {
-      "word": "丝塔",
-      "count": 121
-    },
-    {
-      "word": "安娜丝",
-      "count": 121
-    },
-    {
-      "word": "娜丝塔",
-      "count": 121
-    },
-    {
-      "word": "丝塔夏",
-      "count": 121
-    },
-    {
-      "word": "安娜丝塔",
-      "count": 121
-    },
-    {
-      "word": "娜丝塔夏",
-      "count": 121
-    },
-    {
-      "word": "带来",
-      "count": 120
-    },
-    {
-      "word": "意思",
-      "count": 100
+      "count": 380
     }
   ],
   "highlights": [
     {
-      "rank": 1,
-      "title": "Молчание",
-      "url": "https://www.bilibili.com/video/BV16J1fzYEg1",
-      "category": "影视剪辑",
-      "like_growth": 336416,
-      "views": 3149502,
-      "author": "没劲做饭"
-    },
-    {
-      "rank": 2,
-      "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
-      "url": "https://www.bilibili.com/video/BV1QE1ZzLEP7",
-      "category": "手机游戏",
-      "like_growth": 288275,
-      "views": 2605347,
-      "author": "原神"
-    },
-    {
       "rank": 3,
-      "title": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
-      "url": "https://www.bilibili.com/video/BV1Xt2PzYEwc",
+      "title": "在你首页上躺一会",
+      "url": "https://www.bilibili.com/video/BV1Yw22znEgh",
+      "category": "搞笑",
+      "like_growth": 347831,
+      "views": 3951510,
+      "author": "逗比的雀巢"
+    },
+    {
+      "rank": 14,
+      "title": "📞当我跟我妈打电话，室友在旁边疯狂捣乱📞",
+      "url": "https://www.bilibili.com/video/BV1sT26zXErC",
       "category": "小剧场",
-      "like_growth": 250473,
-      "views": 2150450,
-      "author": "Xavier_白昼"
+      "like_growth": 325874,
+      "views": 3722565,
+      "author": "小仙童大王"
+    },
+    {
+      "rank": 16,
+      "title": "《圣诞夜，但死神替班》",
+      "url": "https://www.bilibili.com/video/BV1T12MzqEeo",
+      "category": "同人·手书",
+      "like_growth": 323438,
+      "views": 2225029,
+      "author": "杰克大魔王jack"
     }
   ],
   "topic_rank": [
     {
       "rank": 1,
       "topic": "#搞笑",
-      "post_count": 6,
-      "post_growth": 6,
-      "trend": "+86%"
+      "post_count": 7,
+      "post_growth": 7,
+      "trend": "+117%"
     },
     {
       "rank": 2,
       "topic": "#updream",
       "post_count": 5,
       "post_growth": 5,
-      "trend": "+71%"
+      "trend": "+83%"
     },
     {
       "rank": 3,
-      "topic": "#原创",
+      "topic": "#生活记录",
+      "post_count": 5,
+      "post_growth": 5,
+      "trend": "+167%"
+    },
+    {
+      "rank": 4,
+      "topic": "#生活",
       "post_count": 4,
       "post_growth": 4,
       "trend": "+200%"
     },
     {
-      "rank": 4,
-      "topic": "#4K",
-      "post_count": 4,
-      "post_growth": 4,
-      "trend": "+133%"
-    },
-    {
       "rank": 5,
-      "topic": "#舌尖真探事务所",
+      "topic": "#音乐现场",
       "post_count": 4,
       "post_growth": 4,
       "trend": "+133%"
     },
     {
       "rank": 6,
-      "topic": "#美食",
+      "topic": "#2026bilibili跨年晚会",
       "post_count": 4,
       "post_growth": 4,
-      "trend": "+100%"
+      "trend": "新增"
     },
     {
       "rank": 7,
-      "topic": "#米哈游",
+      "topic": "#音乐",
       "post_count": 3,
       "post_growth": 3,
       "trend": "+100%"
     },
     {
       "rank": 8,
-      "topic": "#原神",
-      "post_count": 3,
-      "post_growth": 3,
-      "trend": "+150%"
-    },
-    {
-      "rank": 9,
       "topic": "#下饭",
       "post_count": 3,
       "post_growth": 3,
       "trend": "+100%"
     },
     {
+      "rank": 9,
+      "topic": "#米哈游",
+      "post_count": 3,
+      "post_growth": 3,
+      "trend": "+150%"
+    },
+    {
       "rank": 10,
-      "topic": "#生活",
+      "topic": "#原创动画",
       "post_count": 3,
       "post_growth": 3,
       "trend": "+150%"
     },
     {
       "rank": 11,
-      "topic": "#2026",
-      "post_count": 3,
-      "post_growth": 3,
-      "trend": "新增"
-    },
-    {
-      "rank": 12,
-      "topic": "#动画",
-      "post_count": 3,
-      "post_growth": 3,
-      "trend": "+75%"
-    },
-    {
-      "rank": 13,
-      "topic": "#生活记录",
+      "topic": "#混剪",
       "post_count": 3,
       "post_growth": 3,
       "trend": "+100%"
     },
     {
+      "rank": 12,
+      "topic": "#2026影视年终盘点",
+      "post_count": 3,
+      "post_growth": 3,
+      "trend": "新增"
+    },
+    {
+      "rank": 13,
+      "topic": "#盘点",
+      "post_count": 3,
+      "post_growth": 3,
+      "trend": "新增"
+    },
+    {
       "rank": 14,
-      "topic": "#中国",
+      "topic": "#动画种草激励计划",
       "post_count": 3,
       "post_growth": 3,
       "trend": "+100%"
     },
     {
       "rank": 15,
-      "topic": "#美国",
+      "topic": "#抽象",
       "post_count": 3,
       "post_growth": 3,
-      "trend": "+100%"
+      "trend": "+75%"
     },
     {
       "rank": 16,
-      "topic": "#科普",
+      "topic": "#整活",
       "post_count": 3,
       "post_growth": 3,
       "trend": "+100%"
@@ -2217,24 +2212,24 @@
     },
     {
       "rank": 18,
-      "topic": "#miHoYo",
-      "post_count": 2,
-      "post_growth": 2,
-      "trend": "+100%"
+      "topic": "#2026音乐年度盘点",
+      "post_count": 3,
+      "post_growth": 3,
+      "trend": "新增"
     },
     {
       "rank": 19,
-      "topic": "#超级英雄",
-      "post_count": 2,
-      "post_growth": 2,
+      "topic": "#LIVE",
+      "post_count": 3,
+      "post_growth": 3,
       "trend": "+100%"
     },
     {
       "rank": 20,
-      "topic": "#钢铁侠",
-      "post_count": 2,
-      "post_growth": 2,
-      "trend": "+67%"
+      "topic": "#4K",
+      "post_count": 3,
+      "post_growth": 3,
+      "trend": "+100%"
     }
   ]
 }
